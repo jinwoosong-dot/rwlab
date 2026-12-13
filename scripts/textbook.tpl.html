@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RW Lab · Lesson textbook</title>
+<style>
+/*SLIDE_CSS*/
+/* ---- textbook layout (overrides the player styles above) ---- */
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(fonts/PlusJakartaSans-Medium.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(fonts/PlusJakartaSans-ExtraBold.woff2) format('woff2')}
+html,body{height:auto}
+body{display:block;background:#eef1f7;color:#17213b;font-family:'Plus Jakarta Sans',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500;line-height:1.65}
+.tb-bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e3e7f0;display:flex;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
+.tb-bar b{font-size:15px}.tb-bar .sp{flex:1}
+.tb-bar select,.tb-bar button{font:inherit;font-size:14px;font-weight:700;border:1px solid #d9dfec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:#17213b}
+.tb-bar button.pri{background:#2447b8;border-color:#2447b8;color:#fff}
+.tb-wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+.tb-cover{background:linear-gradient(120deg,#16255a,#2447b8 70%,#3f6bf0);color:#fff;border-radius:18px;padding:26px 28px;margin-bottom:18px}
+.tb-cover small{font-size:12px;font-weight:800;letter-spacing:.1em;color:#b9c8ff}.tb-cover h1{margin:6px 0 6px;font-size:28px;line-height:1.25}.tb-cover p{margin:0;color:#dfe6ff}
+.tb-toc{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}.tb-toc li{background:rgba(255,255,255,.14);border-radius:999px;padding:3px 12px;font-size:13px}
+.les{background:#fff;border:1px solid #e3e7f0;border-radius:18px;padding:22px 24px;margin-bottom:18px}
+.les>header{border-bottom:2px solid #17213b;padding-bottom:10px;margin-bottom:6px}.les>header small{font-size:12px;font-weight:800;letter-spacing:.08em;color:#2447b8}.les>header h2{margin:4px 0 4px;font-size:23px;line-height:1.3}.les>header p{margin:0;color:#5b6580;font-size:14.5px}
+.blk{padding:16px 0;border-bottom:1px solid #e3e7f0;break-inside:avoid}.blk:last-of-type{border-bottom:0}
+.blk>h3{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:17px}.blk>h3 i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:#17213b;color:#fff;display:grid;place-items:center;font-size:13px}
+.blk .stagewrap{box-shadow:none;border:1px solid #d9dfec;border-radius:12px;max-width:700px;margin:0 auto 12px}
+.blk .scene{display:flex!important;animation:none}
+.blk .h{opacity:1!important;transform:none!important;transition:none!important}
+.blk *{transition:none!important;animation:none!important}
+.say p{margin:0 0 8px;font-size:15.5px}
+.chk{background:#f3f6ff;border-left:4px solid #2447b8;border-radius:10px;padding:12px 16px;margin:10px 0;break-inside:avoid}
+.chk b.k{font-size:12px;letter-spacing:.06em;color:#2447b8}.chk .q{font-weight:700;margin:4px 0 6px;font-size:16px;line-height:1.5}.chk ol{margin:0 0 8px;padding-left:22px;font-size:15px}.chk ol li{margin:2px 0;font-size:15px}.chk .ans{font-size:14.5px;color:#12805c;border-top:1px dashed #c9d3ee;padding-top:8px}
+.tb-end{background:#e4f6ee;border-radius:12px;padding:12px 16px;margin-top:8px;font-weight:700}
+.tb-foot{font-size:12px;color:#5b6580;text-align:center;margin-top:8px}
+.tb-load{padding:40px;text-align:center;color:#5b6580}
+@media (max-width:640px){.les{padding:16px 14px}.tb-cover{padding:20px 18px}.tb-cover h1{font-size:22px}}
+@media print{@page{size:A4;margin:14mm}body{background:#fff}.tb-bar{display:none}.tb-wrap{max-width:none;padding:0}.les{border:0;padding:0;border-radius:0;break-before:page}.les:first-of-type{break-before:auto}.tb-cover{border-radius:10px}.blk .stagewrap{max-width:150mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head>
+<body>
+<div class="tb-bar"><b id="tbt">RW Lab</b><span class="sp"></span>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ko">한국어</option><option value="zh">中文</option></select>
+  <button class="pri" id="prn"></button></div>
+<div class="tb-wrap" id="out"><div class="tb-load">…</div></div>
+<script>
+const P=new URLSearchParams(location.search),IDS=(P.get('ids')||'gen1').split(',').filter(x=>/^[a-z0-9]+$/.test(x));
+let LANG=P.get('lang')||'en';if(!['en','ko','zh'].includes(LANG))LANG='en';
+const UT={en:P.get('ut')||'',ko:P.get('ut')||'',zh:P.get('ut')||''};
+const TX={en:{book:'Lesson textbook',print:'Print / Save as PDF',check:'CHECK YOURSELF',ans:'Answer',in:'In this book',foot:'RW Lab · original material for digital SAT Reading and Writing practice. SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.',err:'Could not load this lesson.'},
+ ko:{book:'강의 교재',print:'인쇄 / PDF로 저장',check:'확인 문제',ans:'정답',in:'이 교재의 내용',foot:'RW Lab · 디지털 SAT Reading and Writing 연습을 위한 자체 제작 자료. SAT®는 College Board의 등록상표이며, College Board는 이 사이트와 제휴하거나 이 사이트를 보증하지 않습니다.',err:'이 강의를 불러오지 못했어요.'},
+ zh:{book:'课程讲义',print:'打印 / 保存为 PDF',check:'确认题',ans:'答案',in:'本讲义内容',foot:'RW Lab · 为数字 SAT 阅读与写作练习原创的资料。SAT® 是 College Board 的注册商标，College Board 与本网站无关，也不为本网站背书。',err:'无法加载这节课。'}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const BASE={en:{sum:'Summary',left:'Left side',right2:'Right side',check:'Check question'},ko:{sum:'정리',left:'왼쪽',right2:'오른쪽',check:'확인 문제'},zh:{sum:'总结',left:'左边',right2:'右边',check:'确认题'}};
+let DATA=null;
+function draw(){const T=TX[LANG];document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;document.getElementById('lang').value=LANG;document.getElementById('prn').textContent=T.print;
+  const title=UT[LANG]||(DATA[0]?DATA[0].META.title[LANG]:'');document.getElementById('tbt').textContent='RW Lab · '+T.book;document.title='RW Lab · '+title;
+  const out=document.getElementById('out');
+  out.innerHTML=`<div class="tb-cover"><small>RW LAB · ${esc(T.book).toUpperCase()}</small><h1>${esc(title)}</h1>${DATA.length>1?`<p>${T.in}</p><ul class="tb-toc">${DATA.map(d=>`<li>${esc(d.META.title[LANG])}</li>`).join('')}</ul>`:`<p>${esc(DATA[0].META.desc[LANG])}</p>`}</div>`+
+  DATA.map((d,li)=>{const UI=Object.assign({},d.L[LANG]||d.L.en||{},{title:d.META.title[LANG],endh:d.META.endh[LANG],endp:d.META.endp[LANG]});
+    return`<article class="les" data-li="${li}"><header><small>${esc(T.book).toUpperCase()}</small><h2>${esc(d.META.title[LANG])}</h2><p>${esc(d.META.desc[LANG])}</p></header>
+    ${d.SC.map((s,si)=>{let say='',buf=[];const flush=()=>{if(buf.length){say+=`<p>${buf.map(esc).join(' ')}</p>`;buf=[]}};
+      s.b.forEach(b=>{if(b.q){flush();const q=b.q[LANG]||b.q.en;say+=`<div class="chk"><b class="k">${T.check}</b><div class="q">${esc(q.q)}</div><ol type="A">${q.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol><div class="ans"><b>${T.ans}: ${'ABCD'[b.q.a]}</b> — ${esc(q.e)}</div></div>`}else{buf.push(b[LANG]||b.en);if(buf.length>=3)flush()}});flush();
+      return`<section class="blk"><h3><i>${si+1}</i>${esc(s.ch[LANG]||s.ch.en)}</h3><div class="stagewrap"><section class="scene on${s.tight?' tight':''}" data-si="${si}">${s.html}</section></div><div class="say">${say}</div></section>`}).join('')}
+    <div class="tb-end">✓ ${esc(d.META.endp[LANG])}</div></article>`}).join('')+`<p class="tb-foot">${T.foot}</p>`;
+  // final state of every slide: reveal everything and apply the highlight classes the narration adds
+  DATA.forEach((d,li)=>{const art=out.querySelector(`.les[data-li="${li}"]`),UI=Object.assign({},BASE[LANG],d.L[LANG]||d.L.en||{},{title:d.META.title[LANG],endh:d.META.endh[LANG],endp:d.META.endp[LANG]});
+    d.SC.forEach((s,si)=>{const el=art.querySelector(`.scene[data-si="${si}"]`);el.querySelectorAll('[data-l]').forEach(e=>{const v=UI[e.dataset.l]!=null?UI[e.dataset.l]:(d.L.en||{})[e.dataset.l];if(v!=null)e.textContent=v});
+      el.querySelectorAll('.h').forEach(e=>e.classList.add('in'));
+      s.b.forEach(b=>(b.a||[]).forEach(a=>{const[k,sel,v]=a.split(':');let t=null;try{t=el.querySelector(sel)}catch(x){}if(!t)return;if(k==='in')t.classList.add('in');if(k==='add')t.classList.add(v);if(k==='text')t.textContent=v}))})})}
+async function load(){try{DATA=await Promise.all(IDS.map(id=>fetch('lessons/'+id+'.notes.json').then(r=>{if(!r.ok)throw 0;return r.json()})));draw()}catch(e){document.getElementById('out').innerHTML=`<div class="tb-load">${TX[LANG].err}</div>`}}
+document.getElementById('lang').addEventListener('change',e=>{LANG=e.target.value;if(DATA)draw()});
+document.getElementById('prn').addEventListener('click',()=>window.print());
+load();
+</script></body></html>

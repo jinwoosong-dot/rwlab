@@ -20,3 +20,8 @@ Set these in Vercel → Project → Settings → Environment Variables, then red
 - `ANTHROPIC_API_KEY` (required) — without it the button shows "not connected yet".
 - `TUTOR_MODEL` (optional, default `claude-sonnet-5-5`) · `TUTOR_HOURLY_LIMIT` (optional, per IP, default 30).
 The browser also caps each student at 40 questions a day. Set a monthly spend limit in the Anthropic Console as the hard stop.
+
+## Lesson textbook
+`textbook.html?ids=<lesson ids>&lang=en|ko|zh` shows a printable textbook built from each lesson's slides and narration
+(`lessons/<id>.notes.json`). After editing `lessons/src/*.js`, run `node scripts/build_notes.mjs` to rebuild it.
+Fonts in `fonts/` are Plus Jakarta Sans (SIL Open Font License, see `fonts/OFL.txt`).

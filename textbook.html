@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RW Lab · Lesson textbook</title>
+<style>
+
+:root{--ink:#17213b;--mut:#5b6580;--line:#e3e7f0;--pri:#2447b8;--pri2:#e8eefc;--ok:#18a058;--bad:#e0464e;--warn:#f2b632;--subj:#2f6fe4;--verb:#e0464e;--bg:#0f1730}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+.player{max-width:1100px;width:100%;margin:0 auto;padding:12px;display:flex;flex-direction:column;gap:10px;flex:1}
+.top{display:flex;align-items:center;gap:10px;color:#fff}.top h1{font-size:16px;margin:0;font-weight:700}.top .sp{flex:1}
+.top select,.top button{font:inherit;font-size:13px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;padding:6px 10px;cursor:pointer}
+.top select option{color:#000}
+.stagewrap{position:relative;width:100%;aspect-ratio:16/9;background:#fff;border-radius:16px;overflow:hidden;container-type:inline-size;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.scene{position:absolute;inset:0;padding:5cqw 6cqw;display:none;flex-direction:column;gap:2.2cqw;background:linear-gradient(180deg,#fff,#f6f8fd)}
+.scene.on{display:flex;animation:fadein .5s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.kick{font-size:1.5cqw;font-weight:800;letter-spacing:.08em;color:var(--pri);text-transform:uppercase}
+.h2{font-size:3.6cqw;font-weight:800;line-height:1.2;margin:0}
+.h{opacity:0;transform:translateY(1.2cqw);transition:opacity .45s ease,transform .45s ease}
+.h.in{opacity:1;transform:none}
+.big{font-size:3.4cqw;font-weight:700;font-family:Georgia,"Times New Roman",serif;line-height:1.5}
+.tok{padding:.1em .15em;border-radius:.3em;transition:background .4s,color .4s,box-shadow .4s}
+.tok.subj{background:#dfe9ff;color:var(--subj);box-shadow:inset 0 -.2em 0 var(--subj)}
+.tok.verb{background:#ffe3e5;color:var(--verb);box-shadow:inset 0 -.2em 0 var(--verb)}
+.tok.dep{background:#fff1cc;color:#8a5a00;box-shadow:inset 0 -.2em 0 var(--warn)}
+.tok.ing{background:#eee;color:#666;text-decoration:line-through wavy #999}
+.tok.bad{background:#ffe3e5;color:var(--bad);font-weight:800}
+.tok.good{background:#ddf5e7;color:var(--ok);font-weight:800}
+.row{display:flex;align-items:center;gap:1.6cqw;flex-wrap:wrap}
+.chk{display:flex;flex-direction:column;gap:1.1cqw;font-size:2.2cqw}
+.chk div{display:flex;align-items:center;gap:1cqw}.chk i{width:2.6cqw;height:2.6cqw;border-radius:50%;border:.25cqw solid #c9d0e0;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:1.6cqw;color:#fff;transition:.4s}
+.chk .on i{background:var(--ok);border-color:var(--ok)}
+.stamp{font-size:2.4cqw;font-weight:900;border:.35cqw solid;border-radius:1cqw;padding:.4cqw 1.2cqw;transform:rotate(-6deg);display:inline-block}
+.stamp.ok{color:var(--ok);border-color:var(--ok)}.stamp.no{color:var(--bad);border-color:var(--bad)}
+.card{background:#fff;border:.15cqw solid var(--line);border-radius:1.4cqw;padding:1.8cqw 2.2cqw;box-shadow:0 .6cqw 1.8cqw rgba(23,33,59,.06)}
+.chips{display:flex;gap:1cqw;flex-wrap:wrap}.chip{font-size:2cqw;font-weight:700;border-radius:99px;padding:.5cqw 1.4cqw;background:var(--pri2);color:var(--pri)}
+.chip.y{background:#fff1cc;color:#8a5a00}
+.lbl{font-size:1.6cqw;font-weight:800;border-radius:.6cqw;padding:.3cqw .9cqw;color:#fff}
+.lbl.s{background:var(--subj)}.lbl.v{background:var(--verb)}.lbl.r{background:var(--bad)}.lbl.g{background:var(--ok)}
+.cars{display:flex;align-items:center;gap:0;font-size:2.8cqw;font-family:Georgia,serif;font-weight:700}
+.car{background:#eef3ff;border:.25cqw solid var(--pri);border-radius:1.2cqw;padding:1.2cqw 2cqw}
+.link{width:7cqw;display:grid;place-items:center;font-size:3.2cqw;font-weight:900;color:var(--bad);position:relative}
+.link.broken::after{content:"";position:absolute;left:10%;right:10%;top:50%;height:.4cqw;background:var(--bad);transform:rotate(-20deg)}
+.fix{display:grid;grid-template-columns:4.4cqw 1fr;gap:1cqw;align-items:center;font-size:2.3cqw;padding:.6cqw 0}
+.fix b.n{width:3.6cqw;height:3.6cqw;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-size:1.8cqw}
+.fix .s{font-family:Georgia,serif}.fix .p{color:var(--ok);font-weight:900;font-size:1.15em}
+.brace{border-left:.4cqw solid var(--warn);padding-left:1.4cqw;margin-left:1cqw;font-size:2cqw;font-weight:800;color:#8a5a00}
+.vline{display:inline-block;width:.45cqw;height:4.6cqw;background:var(--pri);vertical-align:middle;margin:0 .6cqw;transform:scaleY(0);transition:transform .5s}
+.vline.in{transform:scaleY(1)}
+.side{display:flex;gap:2cqw}.side .card{flex:1;font-size:2cqw}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:1cqw;font-size:2.1cqw}
+.choices div{border:.15cqw solid var(--line);border-radius:1cqw;padding:1cqw 1.4cqw;background:#fff;transition:.4s}
+.choices .x{opacity:.45;text-decoration:line-through}.choices .o{border-color:var(--ok);background:#e9f8ef;font-weight:800}
+.sum li{font-size:2.3cqw;margin:.8cqw 0;line-height:1.4}
+.big-ic{font-size:7cqw}
+.sub{position:absolute;left:4cqw;right:4cqw;bottom:2.4cqw;text-align:center;pointer-events:none}
+.sub span{display:inline;background:rgba(15,23,48,.86);color:#fff;font-size:2cqw;line-height:1.55;padding:.35cqw 1cqw;border-radius:.6cqw;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sub.off{display:none}.sub span:empty{display:none}
+.quiz{position:absolute;inset:0;background:rgba(15,23,48,.6);display:none;align-items:center;justify-content:center;padding:3cqw;z-index:5}
+.quiz.on{display:flex}
+.qbox{background:#fff;border-radius:2cqw;padding:3cqw;width:min(78cqw,100%);box-shadow:0 2cqw 5cqw rgba(0,0,0,.3)}
+.qbox .qk{font-size:1.6cqw;font-weight:800;color:var(--pri);letter-spacing:.06em}
+.qbox h3{font-size:2.7cqw;margin:1cqw 0 2cqw}
+.qbox button.o{display:block;width:100%;text-align:left;font:inherit;font-size:2.2cqw;border:.2cqw solid var(--line);border-radius:1.2cqw;background:#fff;padding:1.4cqw 1.8cqw;margin:.9cqw 0;cursor:pointer;font-family:Georgia,serif}
+.qbox button.o:hover{border-color:var(--pri)}
+.qbox button.o.right{border-color:var(--ok);background:#e9f8ef}.qbox button.o.wrong{border-color:var(--bad);background:#fdecee;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-.6cqw)}75%{transform:translateX(.6cqw)}}
+.qfb{font-size:2cqw;line-height:1.5;margin-top:1.2cqw;min-height:3cqw}
+.qgo{font:inherit;font-size:2cqw;font-weight:800;background:var(--pri);color:#fff;border:0;border-radius:1cqw;padding:1.2cqw 2.4cqw;cursor:pointer;margin-top:1cqw;display:none}
+.ctrl{display:flex;align-items:center;gap:8px;color:#fff}
+.ctrl button{font:inherit;font-size:15px;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:8px 12px;cursor:pointer;min-width:44px;min-height:40px}
+.ctrl button.main{background:#ffd34d;color:#1b2340;border-color:#ffd34d;font-weight:800;min-width:96px}
+.bar{flex:1;display:flex;gap:3px;height:10px;cursor:pointer}
+.bar i{flex:1;background:rgba(255,255,255,.18);border-radius:4px;overflow:hidden;position:relative}
+.bar i b{position:absolute;inset:0;width:0;background:#ffd34d}
+.bar i.q{flex:0 0 10px;background:#7aa2ff}
+.time{font-size:13px;min-width:64px;text-align:right;opacity:.85}
+.chap{display:flex;gap:6px;flex-wrap:wrap}
+.chap button{font:inherit;font-size:12.5px;background:rgba(255,255,255,.06);color:#cfd7f2;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 10px;cursor:pointer}
+.chap button.on{background:#fff;color:var(--ink)}
+.chap button.done::before{content:"✓ ";color:#7be0a3}
+.end{position:absolute;inset:0;background:linear-gradient(135deg,#14275f,#2447b8);color:#fff;display:none;flex-direction:column;align-items:center;justify-content:center;gap:1.6cqw;text-align:center;z-index:6}
+.end.on{display:flex}.end h2{font-size:4cqw;margin:0}.end p{font-size:2cqw;margin:0;opacity:.9}
+.end button{font:inherit;font-size:2.1cqw;font-weight:800;border-radius:1.2cqw;padding:1.3cqw 2.6cqw;cursor:pointer;border:0}
+.end .go{background:#ffd34d;color:#1b2340}.end .re{background:rgba(255,255,255,.15);color:#fff}
+.embed .top{padding-right:52px}.note{color:#8f9bc0;font-size:12px;text-align:center}
+.pass{font-family:Georgia,"Times New Roman",serif;font-size:2.05cqw;line-height:1.6}
+.small{font-size:1.9cqw;line-height:1.5}
+.hl{background:#fff1cc;border-radius:.3em;padding:0 .15em;transition:background .4s}
+.tbl{border-collapse:collapse;font-size:1.9cqw;background:#fff}.tbl th,.tbl td{border:.15cqw solid var(--line);padding:.6cqw 1.2cqw;text-align:center}.tbl th{background:#f2f5fc}
+.tbl td.hit{background:#fff1cc;font-weight:800}
+.scene.tight{gap:1.1cqw;padding-top:3.4cqw}.scene.tight .card{padding:1cqw 1.8cqw}.scene.tight .h2{font-size:3.1cqw}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.4cqw}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- textbook layout (overrides the player styles above) ---- */
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(fonts/PlusJakartaSans-Medium.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(fonts/PlusJakartaSans-ExtraBold.woff2) format('woff2')}
+html,body{height:auto}
+body{display:block;background:#eef1f7;color:#17213b;font-family:'Plus Jakarta Sans',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500;line-height:1.65}
+.tb-bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e3e7f0;display:flex;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
+.tb-bar b{font-size:15px}.tb-bar .sp{flex:1}
+.tb-bar select,.tb-bar button{font:inherit;font-size:14px;font-weight:700;border:1px solid #d9dfec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:#17213b}
+.tb-bar button.pri{background:#2447b8;border-color:#2447b8;color:#fff}
+.tb-wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+.tb-cover{background:linear-gradient(120deg,#16255a,#2447b8 70%,#3f6bf0);color:#fff;border-radius:18px;padding:26px 28px;margin-bottom:18px}
+.tb-cover small{font-size:12px;font-weight:800;letter-spacing:.1em;color:#b9c8ff}.tb-cover h1{margin:6px 0 6px;font-size:28px;line-height:1.25}.tb-cover p{margin:0;color:#dfe6ff}
+.tb-toc{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}.tb-toc li{background:rgba(255,255,255,.14);border-radius:999px;padding:3px 12px;font-size:13px}
+.les{background:#fff;border:1px solid #e3e7f0;border-radius:18px;padding:22px 24px;margin-bottom:18px}
+.les>header{border-bottom:2px solid #17213b;padding-bottom:10px;margin-bottom:6px}.les>header small{font-size:12px;font-weight:800;letter-spacing:.08em;color:#2447b8}.les>header h2{margin:4px 0 4px;font-size:23px;line-height:1.3}.les>header p{margin:0;color:#5b6580;font-size:14.5px}
+.blk{padding:16px 0;border-bottom:1px solid #e3e7f0;break-inside:avoid}.blk:last-of-type{border-bottom:0}
+.blk>h3{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:17px}.blk>h3 i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:#17213b;color:#fff;display:grid;place-items:center;font-size:13px}
+.blk .stagewrap{box-shadow:none;border:1px solid #d9dfec;border-radius:12px;max-width:700px;margin:0 auto 12px}
+.blk .scene{display:flex!important;animation:none}
+.blk .h{opacity:1!important;transform:none!important;transition:none!important}
+.blk *{transition:none!important;animation:none!important}
+.say p{margin:0 0 8px;font-size:15.5px}
+.chk{background:#f3f6ff;border-left:4px solid #2447b8;border-radius:10px;padding:12px 16px;margin:10px 0;break-inside:avoid}
+.chk b.k{font-size:12px;letter-spacing:.06em;color:#2447b8}.chk .q{font-weight:700;margin:4px 0 6px;font-size:16px;line-height:1.5}.chk ol{margin:0 0 8px;padding-left:22px;font-size:15px}.chk ol li{margin:2px 0;font-size:15px}.chk .ans{font-size:14.5px;color:#12805c;border-top:1px dashed #c9d3ee;padding-top:8px}
+.tb-end{background:#e4f6ee;border-radius:12px;padding:12px 16px;margin-top:8px;font-weight:700}
+.tb-foot{font-size:12px;color:#5b6580;text-align:center;margin-top:8px}
+.tb-load{padding:40px;text-align:center;color:#5b6580}
+@media (max-width:640px){.les{padding:16px 14px}.tb-cover{padding:20px 18px}.tb-cover h1{font-size:22px}}
+@media print{@page{size:A4;margin:14mm}body{background:#fff}.tb-bar{display:none}.tb-wrap{max-width:none;padding:0}.les{border:0;padding:0;border-radius:0;break-before:page}.les:first-of-type{break-before:auto}.tb-cover{border-radius:10px}.blk .stagewrap{max-width:150mm}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head>
+<body>
+<div class="tb-bar"><b id="tbt">RW Lab</b><span class="sp"></span>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ko">한국어</option><option value="zh">中文</option></select>
+  <button class="pri" id="prn"></button></div>
+<div class="tb-wrap" id="out"><div class="tb-load">…</div></div>
+<script>
+const P=new URLSearchParams(location.search),IDS=(P.get('ids')||'gen1').split(',').filter(x=>/^[a-z0-9]+$/.test(x));
+let LANG=P.get('lang')||'en';if(!['en','ko','zh'].includes(LANG))LANG='en';
+const UT={en:P.get('ut')||'',ko:P.get('ut')||'',zh:P.get('ut')||''};
+const TX={en:{book:'Lesson textbook',print:'Print / Save as PDF',check:'CHECK YOURSELF',ans:'Answer',in:'In this book',foot:'RW Lab · original material for digital SAT Reading and Writing practice. SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.',err:'Could not load this lesson.'},
+ ko:{book:'강의 교재',print:'인쇄 / PDF로 저장',check:'확인 문제',ans:'정답',in:'이 교재의 내용',foot:'RW Lab · 디지털 SAT Reading and Writing 연습을 위한 자체 제작 자료. SAT®는 College Board의 등록상표이며, College Board는 이 사이트와 제휴하거나 이 사이트를 보증하지 않습니다.',err:'이 강의를 불러오지 못했어요.'},
+ zh:{book:'课程讲义',print:'打印 / 保存为 PDF',check:'确认题',ans:'答案',in:'本讲义内容',foot:'RW Lab · 为数字 SAT 阅读与写作练习原创的资料。SAT® 是 College Board 的注册商标，College Board 与本网站无关，也不为本网站背书。',err:'无法加载这节课。'}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const BASE={en:{sum:'Summary',left:'Left side',right2:'Right side',check:'Check question'},ko:{sum:'정리',left:'왼쪽',right2:'오른쪽',check:'확인 문제'},zh:{sum:'总结',left:'左边',right2:'右边',check:'确认题'}};
+let DATA=null;
+function draw(){const T=TX[LANG];document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;document.getElementById('lang').value=LANG;document.getElementById('prn').textContent=T.print;
+  const title=UT[LANG]||(DATA[0]?DATA[0].META.title[LANG]:'');document.getElementById('tbt').textContent='RW Lab · '+T.book;document.title='RW Lab · '+title;
+  const out=document.getElementById('out');
+  out.innerHTML=`<div class="tb-cover"><small>RW LAB · ${esc(T.book).toUpperCase()}</small><h1>${esc(title)}</h1>${DATA.length>1?`<p>${T.in}</p><ul class="tb-toc">${DATA.map(d=>`<li>${esc(d.META.title[LANG])}</li>`).join('')}</ul>`:`<p>${esc(DATA[0].META.desc[LANG])}</p>`}</div>`+
+  DATA.map((d,li)=>{const UI=Object.assign({},d.L[LANG]||d.L.en||{},{title:d.META.title[LANG],endh:d.META.endh[LANG],endp:d.META.endp[LANG]});
+    return`<article class="les" data-li="${li}"><header><small>${esc(T.book).toUpperCase()}</small><h2>${esc(d.META.title[LANG])}</h2><p>${esc(d.META.desc[LANG])}</p></header>
+    ${d.SC.map((s,si)=>{let say='',buf=[];const flush=()=>{if(buf.length){say+=`<p>${buf.map(esc).join(' ')}</p>`;buf=[]}};
+      s.b.forEach(b=>{if(b.q){flush();const q=b.q[LANG]||b.q.en;say+=`<div class="chk"><b class="k">${T.check}</b><div class="q">${esc(q.q)}</div><ol type="A">${q.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol><div class="ans"><b>${T.ans}: ${'ABCD'[b.q.a]}</b> — ${esc(q.e)}</div></div>`}else{buf.push(b[LANG]||b.en);if(buf.length>=3)flush()}});flush();
+      return`<section class="blk"><h3><i>${si+1}</i>${esc(s.ch[LANG]||s.ch.en)}</h3><div class="stagewrap"><section class="scene on${s.tight?' tight':''}" data-si="${si}">${s.html}</section></div><div class="say">${say}</div></section>`}).join('')}
+    <div class="tb-end">✓ ${esc(d.META.endp[LANG])}</div></article>`}).join('')+`<p class="tb-foot">${T.foot}</p>`;
+  // final state of every slide: reveal everything and apply the highlight classes the narration adds
+  DATA.forEach((d,li)=>{const art=out.querySelector(`.les[data-li="${li}"]`),UI=Object.assign({},BASE[LANG],d.L[LANG]||d.L.en||{},{title:d.META.title[LANG],endh:d.META.endh[LANG],endp:d.META.endp[LANG]});
+    d.SC.forEach((s,si)=>{const el=art.querySelector(`.scene[data-si="${si}"]`);el.querySelectorAll('[data-l]').forEach(e=>{const v=UI[e.dataset.l]!=null?UI[e.dataset.l]:(d.L.en||{})[e.dataset.l];if(v!=null)e.textContent=v});
+      el.querySelectorAll('.h').forEach(e=>e.classList.add('in'));
+      s.b.forEach(b=>(b.a||[]).forEach(a=>{const[k,sel,v]=a.split(':');let t=null;try{t=el.querySelector(sel)}catch(x){}if(!t)return;if(k==='in')t.classList.add('in');if(k==='add')t.classList.add(v);if(k==='text')t.textContent=v}))})})}
+async function load(){try{DATA=await Promise.all(IDS.map(id=>fetch('lessons/'+id+'.notes.json').then(r=>{if(!r.ok)throw 0;return r.json()})));draw()}catch(e){document.getElementById('out').innerHTML=`<div class="tb-load">${TX[LANG].err}</div>`}}
+document.getElementById('lang').addEventListener('change',e=>{LANG=e.target.value;if(DATA)draw()});
+document.getElementById('prn').addEventListener('click',()=>window.print());
+load();
+</script></body></html>
