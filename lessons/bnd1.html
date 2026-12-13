@@ -95,30 +95,62 @@ body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.4cqw}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- player layout v2 (like the AP Micro player): stage, caption strip, thin bar, one control row ---- */
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(../fonts/PlusJakartaSans-Medium.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(../fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(../fonts/PlusJakartaSans-ExtraBold.woff2) format('woff2')}
+html,body{height:auto;min-height:0}
+body{display:block;background:#0f1b3d;font-family:'Plus Jakarta Sans',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500}
+.player{max-width:1040px;padding:18px;display:block;flex:none}
+body.embed .player{max-width:none;padding:0 0 12px}body.embed .stagewrap{border-radius:0}body.embed .sub{border-radius:0}body.embed .bar,body.embed .ctrl,body.embed .chap{margin-left:14px;margin-right:14px}
+.stagewrap{border-radius:18px 18px 0 0;box-shadow:none}
+.sub{position:static;background:#0a1330;color:#fff;text-align:center;padding:10px 20px;min-height:58px;display:flex;align-items:center;justify-content:center;border-radius:0 0 18px 18px;pointer-events:auto}
+.sub span{display:inline;background:none;padding:0;border-radius:0;font-size:clamp(14px,1.9cqw,18px);font-size:clamp(14px,1.75vw,18px);font-weight:700;line-height:1.4}
+.sub.off{display:flex}.sub.off span{visibility:hidden}
+.bar{flex:none;height:6px;gap:3px;margin:12px 0 8px}
+.bar i{background:#22357a;border-radius:3px}.bar i b{background:#5b8cff}.bar i.q{flex:0 0 8px;background:#f2b632}
+.ctrl{gap:8px;flex-wrap:wrap;color:#c9d4f5;font-size:13px}
+.ctrl .sp{flex:1}
+.ctrl button{font-size:14px;font-weight:700;background:#16255a;color:#dce4ff;border:1px solid #2a3f8a;border-radius:10px;padding:8px 12px;min-height:38px;min-width:0;transition:background .15s,transform .1s}
+.ctrl button:hover{background:#1d3073}.ctrl button:active{transform:scale(.97)}
+.ctrl button.main{background:#3f6bf0;border-color:#3f6bf0;color:#fff;font-weight:800;min-width:104px}
+.ctrl button.main:hover{background:#3059d6}
+.ctrl label{display:flex;align-items:center;gap:6px;color:#9fb0e6}
+.ctrl select{font:inherit;font-size:13px;font-weight:700;background:#16255a;color:#dce4ff;border:1px solid #2a3f8a;border-radius:10px;padding:7px 10px;cursor:pointer}
+.ctrl #cc[aria-pressed="true"]{background:#dce4ff;color:#16255a;border-color:#dce4ff}
+.time{min-width:0;text-align:left;color:#9fb0e6;margin-left:4px}
+.chap{margin-top:10px}
+.chap button{font-weight:700;background:#16255a;color:#c9d4f5;border:1px solid #2a3f8a;padding:5px 10px}
+.chap button.on{background:#3f6bf0;border-color:#3f6bf0;color:#fff}
+.note{margin:10px 0 0}
+body.embed .note{display:none}
+@media (max-width:560px){.ctrl label span{display:none}.ctrl button{padding:8px 10px}.ctrl button.main{min-width:84px}.chap button{font-size:12px}}
 </style>
 </head>
 <body>
 <div class="player">
-  <div class="top"><h1 id="ttl"></h1><span class="sp"></span>
-    <select id="lang" aria-label="Language"><option value="en">English</option><option value="ko">한국어</option><option value="zh">中文</option></select>
-    <select id="spd" aria-label="Speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select>
-    <button id="cc" aria-pressed="true">CC</button></div>
+  <h1 id="ttl" hidden></h1>
   <div class="stagewrap" id="stage">
     <div id="scenes"></div>
-    <div class="sub" id="sub"><span id="subt"></span></div>
     <div class="quiz" id="quiz"><div class="qbox"><div class="qk" id="qk"></div><h3 id="qq"></h3><div id="qo"></div><div class="qfb" id="qfb"></div><button class="qgo" id="qgo"></button></div></div>
     <div class="end" id="end"><div class="big-ic">🎉</div><h2 id="endh"></h2><p id="endp"></p><div class="row" style="justify-content:center"><button class="go" id="endgo"></button><button class="re" id="endre"></button></div></div>
   </div>
-  <div class="ctrl"><button id="prev" aria-label="Previous">⏮</button><button id="play" class="main"></button><button id="next" aria-label="Next">⏭</button><div class="bar" id="bar"></div><span class="time" id="time"></span></div>
+  <div class="sub" id="sub"><span id="subt"></span></div>
+  <div class="bar" id="bar"></div>
+  <div class="ctrl"><button id="play" class="main"></button><button id="prev" aria-label="Previous">⏮ <span data-l="prevb"></span></button><button id="next" aria-label="Next"><span data-l="nextb"></span> ⏭</button><span class="time" id="time"></span><span class="sp"></span>
+    <label><span data-l="audio"></span> <select id="lang" aria-label="Language"><option value="en">English</option><option value="ko">한국어</option><option value="zh">中文</option></select></label>
+    <label><span data-l="speed"></span> <select id="spd" aria-label="Speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select></label>
+    <button id="cc" aria-pressed="true"><span data-l="subs"></span></button></div>
   <div class="chap" id="chap"></div>
   <p class="note" id="note"></p>
 </div>
 <script>
 /* ===== UI strings (shared) ===== */
 const BASE={
- en:{play:'▶ Play',pause:'❚❚ Pause',cont:'Continue ▶',check:'Check question',right:'Correct!',wrong:'Not quite. Try again.',go:'Start practice →',go0:'Back to course →',re:'Watch again',note:'If you hear nothing, check your volume. Captions advance automatically.',sum:'Summary',left:'Left side',right2:'Right side'},
- ko:{play:'▶ 재생',pause:'❚❚ 일시정지',cont:'계속 ▶',check:'확인 문제',right:'정답이에요!',wrong:'아쉬워요. 다시 골라 보세요.',go:'연습 문제 시작 →',go0:'코스로 돌아가기 →',re:'다시 보기',note:'소리가 안 들리면 볼륨을 확인하세요. 자막은 자동으로 넘어가요.',sum:'정리',left:'왼쪽',right2:'오른쪽'},
- zh:{play:'▶ 播放',pause:'❚❚ 暂停',cont:'继续 ▶',check:'确认题',right:'答对了！',wrong:'不对，再选一次。',go:'开始练习 →',go0:'返回课程 →',re:'重看',note:'听不到声音时请检查音量。字幕会自动前进。',sum:'总结',left:'左边',right2:'右边'}};
+ en:{play:'▶ Play',pause:'❚❚ Pause',cont:'Continue ▶',check:'Check question',right:'Correct!',wrong:'Not quite. Try again.',go:'Start practice →',go0:'Back to course →',re:'Watch again',prevb:'Prev',nextb:'Next',audio:'Audio',speed:'Speed',subs:'Subtitles',note:'If you hear nothing, check your volume. Captions advance automatically.',sum:'Summary',left:'Left side',right2:'Right side'},
+ ko:{play:'▶ 재생',pause:'❚❚ 일시정지',cont:'계속 ▶',check:'확인 문제',right:'정답이에요!',wrong:'아쉬워요. 다시 골라 보세요.',go:'연습 문제 시작 →',go0:'코스로 돌아가기 →',re:'다시 보기',prevb:'이전',nextb:'다음',audio:'음성',speed:'속도',subs:'자막',note:'소리가 안 들리면 볼륨을 확인하세요. 자막은 자동으로 넘어가요.',sum:'정리',left:'왼쪽',right2:'오른쪽'},
+ zh:{play:'▶ 播放',pause:'❚❚ 暂停',cont:'继续 ▶',check:'确认题',right:'答对了！',wrong:'不对，再选一次。',go:'开始练习 →',go0:'返回课程 →',re:'重看',prevb:'上一段',nextb:'下一段',audio:'配音',speed:'速度',subs:'字幕',note:'听不到声音时请检查音量。字幕会自动前进。',sum:'总结',left:'左边',right2:'右边'}};
 const META={"id":"bnd1","k":"BND","n":1,"min":8,"title":{"en":"Lesson 1 · Complete Sentences & Comma Splices","ko":"1강 · 완전한 문장과 Comma Splice","zh":"第1课 · 完整句子与逗号粘连"},"desc":{"en":"What makes a sentence complete, run-ons and comma splices, 5 ways to join sentences, the “however” trap","ko":"완전한 문장의 조건, run-on과 comma splice, 연결하는 5가지 방법, however 함정","zh":"完整句子的条件、连写句与逗号粘连、5种连接方法、however 陷阱"},"endh":{"en":"Lesson 1 complete","ko":"1강 완료","zh":"第1课完成"},"endp":{"en":"Now practice with test-style questions until the rule feels automatic.","ko":"이제 실전형 문제로 규칙이 손에 익을 때까지 연습해요.","zh":"现在用实战题型练习，直到规则成为本能。"}};
 const L={"en":{"subj":"Subject","verb":"Verb (with tense)","alone":"Stands alone","need":"A complete sentence needs","runon":"Run-on","splice":"Comma splice","rule":"Complete , complete = always wrong","same":"Same job on the SAT","complete":"Complete ✓","notc":"Not complete ✗","fast":"Fixed rules → about 30 seconds per question","key":"Key question: Is it a complete sentence?","dep":"Dependent words","notconj":"Not conjunctions","fan":"FANBOYS = for, and, nor, but, or, yet, so","vlt":"Vertical line test"},"ko":{"subj":"주어","verb":"시제 있는 동사","alone":"혼자 설 수 있음","need":"완전한 문장의 3가지 조건","runon":"Run-on (무구두점)","splice":"Comma splice (쉼표만)","rule":"완전 , 완전 = 무조건 오답","same":"SAT에서는 같은 역할","complete":"완전 ✓","notc":"불완전 ✗","fast":"규칙이 정해져 있음 → 한 문제 약 30초","key":"핵심 질문: 완전한 문장인가?","dep":"종속 접속어","notconj":"접속사가 아님","fan":"FANBOYS = for, and, nor, but, or, yet, so","vlt":"세로줄 테스트"},"zh":{"subj":"主语","verb":"有时态的动词","alone":"能独立成句","need":"完整句子的3个条件","runon":"Run-on（无标点）","splice":"Comma splice（只有逗号）","rule":"完整 , 完整 = 一定错","same":"在SAT中作用相同","complete":"完整 ✓","notc":"不完整 ✗","fast":"规则固定 → 每题约30秒","key":"核心问题：是完整句子吗？","dep":"从属连接词","notconj":"不是连词","fan":"FANBOYS = for, and, nor, but, or, yet, so","vlt":"竖线测试"}};
 const UI={};for(const k of ['en','ko','zh'])UI[k]=Object.assign({},BASE[k],L[k]||{},{title:META.title[k],endh:META.endh[k],endp:META.endp[k]});
@@ -199,7 +231,7 @@ $('#spd').onchange=e=>{speed=+e.target.value;if(AUD)AUD.playbackRate=speed;if(pl
 $('#cc').onclick=()=>{cc=!cc;$('#sub').classList.toggle('off',!cc);$('#cc').setAttribute('aria-pressed',cc)};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.code==='Space'){e.preventDefault();playing?pause():play()}if(e.key==='ArrowRight')$('#next').click();if(e.key==='ArrowLeft')$('#prev').click()});
 try{speechSynthesis.onvoiceschanged=()=>{}}catch(e){}
-if(parent!==window)document.body.classList.add('embed');loadMan();buildScenes();applyStatic();show(0);$('#subt').textContent=txt(FLAT[0].b);
+if(parent!==window){document.body.classList.add('embed');const post=()=>{try{parent.postMessage({type:'lessonSize',id:META.id,h:Math.ceil(document.querySelector('.player').getBoundingClientRect().height)},'*')}catch(e){}};try{new ResizeObserver(post).observe(document.querySelector('.player'))}catch(e){}window.addEventListener('load',post);setTimeout(post,300)}loadMan();buildScenes();applyStatic();show(0);$('#subt').textContent=txt(FLAT[0].b);
 </script>
 </body>
 </html>

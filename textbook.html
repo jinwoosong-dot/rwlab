@@ -94,6 +94,37 @@ body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.4cqw}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
+/* ---- player layout v2 (like the AP Micro player): stage, caption strip, thin bar, one control row ---- */
+@font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(../fonts/PlusJakartaSans-Medium.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(../fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(../fonts/PlusJakartaSans-ExtraBold.woff2) format('woff2')}
+html,body{height:auto;min-height:0}
+body{display:block;background:#0f1b3d;font-family:'Plus Jakarta Sans',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500}
+.player{max-width:1040px;padding:18px;display:block;flex:none}
+body.embed .player{max-width:none;padding:0 0 12px}body.embed .stagewrap{border-radius:0}body.embed .sub{border-radius:0}body.embed .bar,body.embed .ctrl,body.embed .chap{margin-left:14px;margin-right:14px}
+.stagewrap{border-radius:18px 18px 0 0;box-shadow:none}
+.sub{position:static;background:#0a1330;color:#fff;text-align:center;padding:10px 20px;min-height:58px;display:flex;align-items:center;justify-content:center;border-radius:0 0 18px 18px;pointer-events:auto}
+.sub span{display:inline;background:none;padding:0;border-radius:0;font-size:clamp(14px,1.9cqw,18px);font-size:clamp(14px,1.75vw,18px);font-weight:700;line-height:1.4}
+.sub.off{display:flex}.sub.off span{visibility:hidden}
+.bar{flex:none;height:6px;gap:3px;margin:12px 0 8px}
+.bar i{background:#22357a;border-radius:3px}.bar i b{background:#5b8cff}.bar i.q{flex:0 0 8px;background:#f2b632}
+.ctrl{gap:8px;flex-wrap:wrap;color:#c9d4f5;font-size:13px}
+.ctrl .sp{flex:1}
+.ctrl button{font-size:14px;font-weight:700;background:#16255a;color:#dce4ff;border:1px solid #2a3f8a;border-radius:10px;padding:8px 12px;min-height:38px;min-width:0;transition:background .15s,transform .1s}
+.ctrl button:hover{background:#1d3073}.ctrl button:active{transform:scale(.97)}
+.ctrl button.main{background:#3f6bf0;border-color:#3f6bf0;color:#fff;font-weight:800;min-width:104px}
+.ctrl button.main:hover{background:#3059d6}
+.ctrl label{display:flex;align-items:center;gap:6px;color:#9fb0e6}
+.ctrl select{font:inherit;font-size:13px;font-weight:700;background:#16255a;color:#dce4ff;border:1px solid #2a3f8a;border-radius:10px;padding:7px 10px;cursor:pointer}
+.ctrl #cc[aria-pressed="true"]{background:#dce4ff;color:#16255a;border-color:#dce4ff}
+.time{min-width:0;text-align:left;color:#9fb0e6;margin-left:4px}
+.chap{margin-top:10px}
+.chap button{font-weight:700;background:#16255a;color:#c9d4f5;border:1px solid #2a3f8a;padding:5px 10px}
+.chap button.on{background:#3f6bf0;border-color:#3f6bf0;color:#fff}
+.note{margin:10px 0 0}
+body.embed .note{display:none}
+@media (max-width:560px){.ctrl label span{display:none}.ctrl button{padding:8px 10px}.ctrl button.main{min-width:84px}.chap button{font-size:12px}}
+
 /* ---- textbook layout (overrides the player styles above) ---- */
 @font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(fonts/PlusJakartaSans-Medium.woff2) format('woff2')}
 @font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
