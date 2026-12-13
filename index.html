@@ -511,6 +511,66 @@ details.unit .pstep .sub{font-size:13px}
 #bnav button i svg{width:22px;height:22px}
 @media (max-width:760px){#helpb{display:inline-flex!important;font-size:0;padding:6px 11px}#helpb::before{content:'?';font-size:15px;font-weight:800}}
 @media (max-width:760px){.bar>*{white-space:nowrap}#acct,.bar .btn{padding:7px 12px;font-size:13px}#langsel{max-width:84px;font-size:12px}#mabout{font-size:12.5px;padding:4px 2px}.bar{gap:5px!important}}
+/* v2 shell */
+.hero2{background:#14224d;color:#fff;border-radius:18px;padding:26px 28px 24px;margin-bottom:18px}
+.hero2 .h2-k{font-size:12px;font-weight:800;letter-spacing:.08em;color:#aebcf0}
+.hero2 h1{color:#fff;margin:8px 0 8px;font-size:clamp(22px,3.2vw,30px);line-height:1.25}
+.hero2 p{margin:0 0 18px;color:#d5dcf5;max-width:720px;font-size:15.5px}
+.h2-row{display:flex;gap:14px;align-items:stretch;flex-wrap:wrap}
+.btn.cta{background:#fff;color:#14224d;border-color:#fff;font-size:16px;font-weight:800;padding:14px 22px;border-radius:12px;align-self:center;text-align:left}
+.btn.cta:hover{background:#eef2ff}
+.h2-prog{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 16px;display:flex;flex-direction:column;min-width:140px;font-size:12px;color:#c9d2f2}
+.h2-prog b{font-size:22px;color:#fff}.h2-prog>i{display:block;height:5px;border-radius:4px;background:rgba(255,255,255,.2);margin-top:6px;overflow:hidden}.h2-prog em{display:block;height:100%;background:#fff}
+.how2{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.hw{border:2px solid #14224d;border-radius:12px;background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--mut)}.hw b{color:var(--ink);font-size:14.5px}
+.ugrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.ucard,.tcard{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px 16px;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.ucard:hover,.tcard:hover{border-color:var(--pri)}.ucard.on{border:2px solid var(--pri)}
+.ucard>b{font-size:16px;line-height:1.3}.tcard>b{font-size:24px}
+.uc-k{font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--mut);text-transform:uppercase}
+.ucard .u-p,.u2-p .u-p{display:block;height:6px;border-radius:4px;background:#e8ecf4;overflow:hidden;margin-top:6px;width:100%}.ucard .u-p i,.u2-p .u-p i{display:block;height:100%;background:var(--pri)}
+.tri{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:18px}
+.fold{margin-top:18px}.fold>summary{cursor:pointer;font-weight:700;color:var(--mut);padding:6px 0}.fold .card{margin-top:8px}
+.foot2{margin-top:26px;font-size:12.5px;color:var(--mut);line-height:1.7}.foot2 a{color:var(--pri);cursor:pointer;font-weight:600}
+.lead2{color:var(--mut);max-width:760px;margin:0 0 16px}.lead2 b{color:var(--ink)}
+.unit2{padding:16px 18px}.u2-h{display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}.u2-h h2{margin:2px 0 2px;font-size:20px}.u2-p{min-width:190px}
+.trow2{display:flex;align-items:center;gap:10px;padding:9px 8px;border-bottom:1px solid var(--line);border-radius:8px}.trow2.cur{background:var(--pri2)}
+.tr-m{flex:1;min-width:0;display:flex;gap:12px;align-items:baseline;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0}.tr-m b{font-size:15px}.tr-m:hover b{color:var(--pri)}
+.tr-n{color:var(--mut);font-weight:700;min-width:28px}.tr-min{font-size:12.5px;color:var(--mut);white-space:nowrap}
+.tr-s{display:flex;gap:6px;flex-wrap:nowrap}
+.stp{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;color:var(--ink);white-space:nowrap}
+.stp:hover{border-color:var(--pri)}.stp.done{background:var(--okbg);border-color:#bfe6d4;color:var(--ok)}.stp.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.u2-f{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 8px 2px}.u2-f.cur{background:var(--pri2);border-radius:8px;padding:10px 8px;margin-top:6px}
+.tp{display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:start}
+.tp-side{position:sticky;top:76px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:2px}.tp-side>b{margin-bottom:8px}
+.sd{display:flex;gap:8px;align-items:flex-start;border:0;background:none;font:inherit;font-size:13.5px;color:inherit;text-align:left;padding:7px 8px;border-radius:8px;cursor:pointer;line-height:1.35}
+.sd:hover{background:#f1f3f8}.sd.on{background:#14224d;color:#fff}.sd i{flex:none;width:16px;height:16px;border-radius:50%;border:2px solid #b8c1d6;margin-top:1px;font-style:normal;font-size:10px;display:grid;place-items:center}.sd i.done{background:var(--ok);border-color:var(--ok);color:#fff}.sd.back{color:var(--mut);margin-top:6px}
+.tp-main h1{margin:4px 0 6px}.tp-main>.sub a{color:var(--pri);cursor:pointer}
+.pills{display:inline-flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px;margin:8px 0 6px;flex-wrap:wrap}
+.pl{display:flex;align-items:center;gap:7px;padding:6px 14px 6px 8px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}.pl:hover{background:#f1f3f8}
+.pl i{font-style:normal;width:22px;height:22px;border-radius:50%;border:2px solid #14224d;display:grid;place-items:center;font-size:12px}.pl.done i{background:var(--ok);border-color:var(--ok);color:#fff}
+.tp-main section{margin-top:22px;scroll-margin-top:84px}.tp-main section>h2{display:flex;align-items:center;gap:10px;font-size:19px;margin:0 0 10px}
+.tp-main section>h2 i{font-style:normal;width:28px;height:28px;border-radius:50%;background:#14224d;color:#fff;display:grid;place-items:center;font-size:14px}
+.vbox{position:relative;aspect-ratio:16/9;background:#14224d;border-radius:14px;overflow:hidden}.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tqq{margin-top:10px}.tqres{display:flex;align-items:center;gap:14px;background:var(--warnbg);border-radius:12px;padding:14px 16px;margin-bottom:12px}.tqres.ok{background:var(--okbg)}.tqres b{font-size:26px}
+.utcta{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:2px solid #14224d;border-radius:14px;padding:14px 16px;background:#fff}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:26px;padding-top:16px;border-top:1px solid var(--line)}.pn button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;max-width:48%}.pn button.r{text-align:right;margin-left:auto}.pn button:hover{border-color:var(--pri)}
+.bk2{border:0;background:none;font:inherit;font-size:13.5px;font-weight:700;color:var(--pri);cursor:pointer;padding:0;margin-bottom:8px;display:block}
+#askfab{position:fixed;right:18px;bottom:18px;z-index:40;border:0;border-radius:999px;background:#14224d;color:#fff;font:inherit;font-weight:800;font-size:15px;padding:12px 18px;cursor:pointer;box-shadow:0 6px 20px rgba(20,34,77,.35)}
+#askfab:hover{background:var(--pri)}
+#askp{display:none;position:fixed;right:18px;bottom:18px;z-index:41;width:min(400px,calc(100vw - 24px));height:min(560px,calc(100vh - 100px));background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 48px rgba(20,34,77,.28);flex-direction:column;overflow:hidden}
+#askp.on{display:flex}
+.ak-h{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#14224d;color:#fff}.ak-h .sub{color:#c9d2f2;font-size:12px}.ak-x{border:0;background:none;color:#fff;font-size:16px;cursor:pointer;padding:4px 6px}
+.ak-b{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px;background:#f5f7fb}
+.ak-m{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14.5px;line-height:1.5;word-break:break-word}.ak-m.u{align-self:flex-end;background:var(--pri);color:#fff}.ak-m.a{align-self:flex-start;background:#fff;border:1px solid var(--line)}.ak-m.err{background:var(--warnbg);border-color:#f0d48a}
+.ak-m code{background:#eef1f8;border-radius:4px;padding:0 4px}
+.ak-m.dots{display:flex;gap:4px}.ak-m.dots i{width:6px;height:6px;border-radius:50%;background:#9aa5c0;animation:akd 1s infinite}.ak-m.dots i:nth-child(2){animation-delay:.15s}.ak-m.dots i:nth-child(3){animation-delay:.3s}@keyframes akd{0%,100%{opacity:.3}50%{opacity:1}}
+.ak-e p{margin:0 0 10px;color:var(--mut);font-size:14px}.ak-s{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-size:14px;cursor:pointer;margin-bottom:6px;color:inherit}.ak-s:hover{border-color:var(--pri)}
+.ak-f{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}.ak-f textarea{flex:1;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font:inherit;font-size:14.5px;resize:none;min-height:40px;max-height:110px}
+.ak-n{font-size:11.5px;color:var(--mut);padding:0 12px 9px}
+body.exam #askfab,body.exam #askp{display:none!important}
+@media (max-width:860px){.vrow .sp{flex-basis:100%}.tp{grid-template-columns:1fr}.tp-side{position:static;display:none}.trow2{flex-wrap:wrap}.tr-m{flex-basis:100%}.tr-min{order:3;margin-left:auto}.tr-s{order:2}}
+@media (max-width:760px){#bnav{grid-template-columns:repeat(4,1fr)!important}#askfab{bottom:calc(74px + env(safe-area-inset-bottom));right:12px;padding:11px 14px}#askfab span{display:none}#askp{right:8px;left:8px;width:auto;bottom:calc(70px + env(safe-area-inset-bottom));height:min(520px,calc(100vh - 150px))}.hero2{padding:20px 18px}.btn.cta{width:100%}#mabout{display:none!important}}
 </style>
 </head>
 <body>
@@ -1898,8 +1958,8 @@ function punc(o){o=stripH(o);if(/;/.test(o))return'semi';if(/:/.test(o))return'c
 let xqi=0;
 const WDEF2={n:['지문에 근거가 없어요.','Nothing in the text supports this.','文中没有依据。'],o:['지문이 말하는 방향과 반대예요.','This goes the opposite way from the text.','与原文方向相反。'],r:['내용은 맞지만 질문이 시킨 일을 하지 않아요.','True, but it does not do what the question asks.','内容没错，但没有完成题目要求。'],h:['필요한 것의 일부만 충족해요.','It covers only part of what is needed.','只满足了一部分要求。'],x:['지문보다 표현이 너무 강해요.','This is stronger than what the text says.','说法比原文更绝对。'],d:['표의 숫자와 맞지 않아요.','This does not match the numbers in the table.','与表中数字不符。'],l:['앞뒤 문장의 관계와 맞지 않는 연결어예요.','This transition does not fit how the two sentences relate.','这个连接词不符合前后句的关系。'],v:['단어 뜻이 빈칸 주변 단서와 맞지 않아요.','The meaning does not fit the clues around the blank.','词义与空格周围的线索不符。'],
 gs:['완전한 문장 두 개를 올바르게 잇지 못해요.','It does not correctly join two complete sentences.','不能正确连接两个完整句子。'],gk:['콜론·세미콜론을 쓸 조건이 맞지 않아요.','The conditions for a colon or semicolon are not met.','不符合使用冒号或分号的条件。'],gi:['삽입구를 여는 부호와 닫는 부호가 짝이 맞지 않아요.','The marks that open and close the extra information do not match.','插入语前后的标点不配对。'],gn:['끊으면 안 되는 자리에 구두점을 넣었어요.','It puts punctuation where nothing should interrupt.','在不该断开的地方加了标点。'],gp:['구두점 규칙에 맞지 않아요.','This breaks a punctuation rule.','不符合标点规则。'],ga:['진짜 주어의 수(단수·복수)와 맞지 않아요.','It does not agree in number with the true subject.','与真正主语的单复数不一致。'],gt:['문장의 시간 표현과 시제가 맞지 않아요.','The tense does not match the time clues in the sentence.','时态与句中的时间线索不符。'],gv:['시제가 없는 형태라 본동사가 될 수 없어요.','This form has no tense, so it cannot be the main verb.','这种形式没有时态，不能作谓语动词。'],gr:['가리키는 명사와 수가 맞지 않는 대명사예요.','The pronoun does not match the noun it refers to.','代词与所指名词不一致。'],gq:['소유·복수·줄임말 중 잘못된 형태예요.','Wrong form: check possessive vs. plural vs. contraction.','所有格、复数、缩写形式用错了。'],gm:['쉼표 바로 뒤에 수식받는 대상이 오지 않아요.','The thing being described does not come right after the comma.','逗号后面没有紧跟被修饰的对象。']};
-const NX2=(s,d,p,q,c,e,w)=>{const t=(++xqi*3+1)%4;c=c.slice();const ws=['',w[0],w[1],w[2]];[c[0],c[t]]=[c[t],c[0]];[ws[0],ws[t]]=[ws[t],ws[0]];
-  const o={id:'Y'+xqi,set:'P',s,d,p,q:q||({WIC:STEM.blank,BND:STEM.conv,FSS:STEM.conv,TRN:STEM.trans,INF:STEM.logic})[s],c,a:t};
+const NX2=(s,d,p,q,c,e,w,tp)=>{const t=(++xqi*3+1)%4;c=c.slice();const ws=['',w[0],w[1],w[2]];[c[0],c[t]]=[c[t],c[0]];[ws[0],ws[t]]=[ws[t],ws[0]];
+  const o={id:'Y'+xqi,set:'P',s,d,p,q:q||({WIC:STEM.blank,BND:STEM.conv,FSS:STEM.conv,TRN:STEM.trans,INF:STEM.logic})[s],c,a:t};if(tp)o.tp=tp;
   Object.defineProperty(o,'e',{enumerable:true,get:()=>L3(e[0],e[1],e[2])});
   Object.defineProperty(o,'w',{enumerable:true,get:()=>ws.map(x=>{if(!x)return'';const a=typeof x==='string'?[x].concat(WDEF2[x]):x;return a[0]+'|'+L3(a[1],a[2],a[3])})});
   Q.push(o)};
@@ -2057,6 +2117,58 @@ NX2('SYN',3,NT(['Concrete is the most widely used building material.','Producing
  ['"환경적 장점" = 이산화탄소 20% 감소예요. 강도는 장점이지만 환경과는 달라요.','The environmental advantage is the 20% cut in carbon dioxide; strength is an advantage, but not an environmental one.','“环境优势”是二氧化碳减少20%；强度是优点，但不是环境方面的。'],[['h','장점이긴 하지만 환경적 장점이 아니에요.','An advantage, but not an environmental one.','是优点，但不是环境方面的优点。'],'r',['h','재활용 유리를 쓴다는 사실만 있고, 그 효과(배출 감소)가 없어요.','It says recycled glass is used but not the benefit (lower emissions).','只说用了回收玻璃，没说效果（减排）。']]);
 NX2('SYN',3,NT(['Psychologist Aiko Mori studied whether background music affects reading speed.','She had 120 volunteers read the same article.','Half read in silence; half read with instrumental music playing.','The music group read 8 percent more slowly.','Comprehension scores were the same for both groups.']),'The student wants to describe the methodology of Mori\'s study. Which choice most effectively uses relevant information from the notes to accomplish this goal?',['Mori had 120 volunteers read the same article, half in silence and half with instrumental music playing.','The music group read 8 percent more slowly, though comprehension scores were the same.','Mori studied whether background music affects reading speed.','Mori found that background music slows reading.'],
  ['methodology는 "어떻게 실험했는가"예요. 참가자 수와 조건을 말하는 선택지가 답이에요.','Methodology means how the study was done: the participants and the conditions.','methodology 指“怎么做的研究”：参与者和实验条件。'],[['r','이건 결과예요. 질문은 방법을 물었어요.','These are results; the question asks for the method.','这是结果；题目问的是方法。'],['h','연구 질문일 뿐, 어떻게 했는지는 없어요.','This is the research question, not how it was carried out.','这只是研究问题，没有说明如何进行。'],'r']);
+
+/* ===== 문법 강의별 문항 보강 (자체 제작) — tp: 해당 강의 ===== */
+const G=(tp,d,p,c,e,w)=>NX2(tp.slice(0,3).toUpperCase(),d,p,0,c,e,w,tp);
+// bnd1
+G('bnd1',2,`The glacier has retreated two kilometers since ${BL} scientists expect the pace to increase.`,['1990, and','1990,','1990 and,','1990'],['빈칸 앞뒤가 모두 완전한 문장이에요. 쉼표 + and로 이어요.','Both sides are complete sentences, so join them with a comma + "and."','前后都是完整句子，用逗号加 and 连接。'],['gs','gp','gs']);
+G('bnd1',3,`Although the bridge was completed in ${BL} did not open to traffic until 1934.`,['1932, it','1932. It','1932; it','1932 it'],['Although로 시작하는 앞부분은 혼자 설 수 없어요. 쉼표로 뒤 문장에 붙여요.','The "Although" part cannot stand alone, so attach it to the main clause with a comma.','Although 引导的部分不能独立成句，用逗号接到主句上。'],[['gs','마침표 앞 "Although…"가 문장 조각이 돼요.','The "Although…" part becomes a fragment before the period.','句号前的 Although… 成了残句。'],['gk','세미콜론 앞이 완전한 문장이 아니에요.','What comes before the semicolon is not a complete sentence.','分号前不是完整句子。'],'gs']);
+// bnd2
+G('bnd2',1,`The storm knocked out power across the ${BL} crews worked through the night to restore it.`,['city; repair','city, repair','city repair','city: and repair'],['완전한 문장 두 개예요. 세미콜론은 마침표처럼 두 문장을 나눠요.','Two complete sentences: a semicolon separates them like a soft period.','两个完整句子：分号像句号一样把它们分开。'],['gs','gs','gk']);
+G('bnd2',2,`The lab ordered supplies from three cities: Lyon, ${BL} and Osaka, Japan.`,['France; Lagos, Nigeria;','France, Lagos, Nigeria,','France; Lagos; Nigeria;','France, Lagos; Nigeria,'],['항목 안에 쉼표(도시, 나라)가 있으면 항목 사이는 세미콜론으로 나눠요.','When list items contain commas (city, country), separate the items with semicolons.','列表项内部有逗号（城市, 国家）时，项与项之间用分号。'],['gk','gk','gk']);
+G('bnd2',3,`The team had a single ${BL} reach the summit before the monsoon arrived.`,['goal:','goal;','goal,','goal'],['앞이 완전한 문장이고 뒤가 그 goal의 내용이에요 → 콜론.','A complete sentence, then what the goal is → colon.','前面是完整句子，后面说明目标内容 → 冒号。'],['gk','gs','gs']);
+// bnd3
+G('bnd3',1,`The capybara, the world's largest ${BL} lives near rivers and lakes in South America.`,['rodent,','rodent','rodent;','rodent:'],['"the world\'s largest rodent"는 쉼표로 연 삽입구예요. 쉼표로 닫아요.','"The world\'s largest rodent" opens with a comma, so close it with a comma.','“the world\'s largest rodent”以逗号开头，也用逗号结束。'],['gi','gi','gi']);
+G('bnd3',2,`The city's oldest bridge—built in 1790 and repaired many times ${BL} still carries traffic today.`,['since—','since,','since','since;'],['대시로 연 삽입구는 대시로 닫아요.','Extra information opened with a dash must close with a dash.','用破折号开头的插入语要用破折号结束。'],['gi','gi','gi']);
+G('bnd3',2,`My neighbor's dog, a small terrier named ${BL} barks at every delivery truck.`,['Pepper,','Pepper','Pepper—','Pepper;'],['삽입구 "a small terrier named Pepper"를 쉼표 두 개로 감싸요.','Wrap "a small terrier named Pepper" in two commas.','用两个逗号把“a small terrier named Pepper”括起来。'],['gi','gi','gi']);
+G('bnd3',3,`The committee's final report (which ran to more than four hundred ${BL} was released without a summary.`,['pages)','pages),','pages,','pages—'],['괄호로 열었으면 괄호로 닫아요. 주어(report)와 동사(was) 사이라 쉼표는 더 필요 없어요.','Close the parenthesis you opened; no comma is needed between the subject (report) and its verb (was).','用括号开头就用括号结束；主语 report 和谓语 was 之间不需要逗号。'],['gn','gi','gi']);
+// bnd4
+G('bnd4',1,`The recipe requires flour, ${BL} butter.`,['sugar, and','sugar; and','sugar and,','sugar: and'],['단순한 목록은 쉼표로 나누고, 마지막 항목 앞에 and를 써요.','A simple list uses commas, with "and" before the last item.','简单的列举用逗号，最后一项前加 and。'],['gk','gn','gk']);
+G('bnd4',1,`The students in Ms. Alvarez's chemistry ${BL} presented their projects on Friday.`,['class','class,','class;','class:'],['주어(The students … class)와 동사(presented) 사이는 끊지 않아요.','Nothing separates the subject (The students … class) from its verb (presented).','主语（The students … class）和谓语（presented）之间不加标点。'],['gn','gn','gn']);
+G('bnd4',1,`Dolphins ${BL} with one another using clicks and whistles.`,['communicate','communicate,','communicate;','communicate:'],['동사와 그 뒤 전치사구 사이에는 구두점이 필요 없어요.','No punctuation is needed between the verb and the phrase that completes it.','动词和后面的介词短语之间不需要标点。'],['gn','gn','gn']);
+G('bnd4',2,`The museum's new exhibit ${BL} more than two hundred photographs from the 1920s.`,['features','features,','features:','features—'],['동사(features)와 목적어 사이는 끊지 않아요. 콜론 앞은 완전한 문장이어야 해요.','Do not separate the verb (features) from its object; a colon needs a complete sentence before it.','动词 features 和宾语之间不断开；冒号前必须是完整句子。'],['gn','gn','gn']);
+G('bnd4',2,`The festival attracts visitors from countries such ${BL} Brazil, Kenya, and Japan.`,['as','as,','as:','as;'],['such as 뒤에는 구두점 없이 예시가 바로 와요.','Examples follow "such as" directly, with no punctuation.','such as 后面直接接例子，不加标点。'],['gn','gn','gn']);
+G('bnd4',2,`The film director Ana ${BL} is known for her long, unbroken shots.`,['Okafor','Okafor,','Okafor—','Okafor:'],['이름이 "어느 감독인지"를 알려주는 필수 정보라서 쉼표로 떼지 않아요.','The name tells us which director, so it is essential and takes no commas.','人名说明是哪位导演，是必要信息，不用逗号隔开。'],['gn','gn','gn']);
+G('bnd4',3,`Researchers have long ${BL} that sleep helps the brain store new memories.`,['believed','believed,','believed:','believed;'],['동사와 that절 사이는 끊지 않아요.','Do not put punctuation between a verb and its "that" clause.','动词和 that 从句之间不加标点。'],['gn','gn','gn']);
+G('bnd4',3,`The engineer tested the prototype ${BL} recorded the results in a notebook.`,['twice and','twice, and','twice; and','twice and,'],['주어 하나에 동사 둘(tested, recorded)이에요. 완전한 문장 두 개가 아니라서 and 앞에 쉼표를 쓰지 않아요.','One subject with two verbs (tested, recorded): not two sentences, so no comma before "and."','一个主语带两个动词（tested, recorded），不是两个句子，and 前不加逗号。'],[['gn','and 뒤에 주어가 없어서 완전한 문장이 아니에요. 쉼표가 필요 없어요.','There is no subject after "and," so it is not a full sentence and needs no comma.','and 后面没有主语，不是完整句子，不需要逗号。'],'gk','gn']);
+// fss1
+G('fss1',1,`The birds in the old oak tree ${BL} every morning at sunrise.`,['sing','sings','is singing','has sung'],['주어는 birds(복수)예요. "in the old oak tree"는 가려요.','The subject is "birds" (plural); cover up "in the old oak tree."','主语是 birds（复数）；把“in the old oak tree”遮住。'],['ga','ga','ga']);
+G('fss1',2,`Each of the paintings in the two galleries ${BL} insured separately.`,['is','are','were','have been'],['Each는 단수예요. "of the paintings…"에 속지 마세요.','"Each" is singular; do not be fooled by "of the paintings…"','Each 是单数；别被“of the paintings…”迷惑。'],['ga','ga','ga']);
+G('fss1',2,`Neither the coach nor the players ${BL} satisfied with the referee's decision.`,['were','was','is','has been'],['neither A nor B는 동사와 가까운 B(players, 복수)에 맞춰요.','With "neither A nor B," the verb agrees with the nearer one (players, plural).','neither A nor B 的谓语与较近的 B（players，复数）一致。'],['ga','ga','ga']);
+G('fss1',3,`Among the artifacts recovered from the shipwreck ${BL} a bronze astrolabe.`,['was','were','are','have been'],['주어가 동사 뒤에 있어요: a bronze astrolabe(단수).','The subject comes after the verb: "a bronze astrolabe" (singular).','主语在动词后面：a bronze astrolabe（单数）。'],['ga','ga','ga']);
+G('fss1',3,`The number of students who commute by bicycle ${BL} doubled since 2015.`,['has','have','are','were'],['"The number"는 단수예요. (A number of는 복수)','"The number" is singular. ("A number of" is plural.)','“The number”是单数。（“A number of”才是复数）'],['ga','ga','ga']);
+// fss3
+G('fss3',1,`The company announced that ${BL} would open three new stores next year.`,['it','they','he','those'],['The company는 단수 사물이에요 → it.','"The company" is a singular thing → "it."','The company 是单数的事物 → it。'],['gr','gr','gr']);
+G('fss3',1,`Maria and her brother forgot ${BL} tickets at home.`,['their','her','its','his'],['주인이 두 사람(Maria and her brother)이에요 → their.','Two owners (Maria and her brother) → "their."','所有者是两个人 → their。'],['gr','gr','gr']);
+G('fss3',2,`Each of the female athletes brought ${BL} own equipment.`,['her','their','its','our'],['Each는 단수이고, 여자 선수들 각각이에요 → her.','"Each" is singular, and each one is a female athlete → "her."','Each 是单数，指每一位女运动员 → her。'],['gr','gr','gr']);
+G('fss3',2,`The jury reached ${BL} verdict after only two hours.`,['its','their','his','our'],['jury는 하나의 집단으로 판단을 내렸어요 → 단수 its.','The jury acted as one group → singular "its."','陪审团作为一个整体作出裁决 → 单数 its。'],['gr','gr','gr']);
+G('fss3',2,`The scientist ${BL} discovered the comet was only nineteen.`,['who','whom','which','whose'],['discovered의 주어 자리이고 사람이에요 → who.','It is the subject of "discovered" and refers to a person → "who."','它是 discovered 的主语，指人 → who。'],['gr','gr','gr']);
+G('fss3',2,`Unlike its larger relatives, the pygmy hippo spends much of ${BL} time on land.`,['its','their','our','whose'],['가리키는 명사는 the pygmy hippo(단수)예요 → its.','The noun is "the pygmy hippo" (singular) → "its."','所指名词是 the pygmy hippo（单数）→ its。'],['gr','gr','gr']);
+G('fss3',3,`The manager told the interns that the final decision was ${BL} to make.`,['theirs','their','them','they'],['뒤에 명사가 없으니 소유대명사 theirs("그들의 것")가 필요해요.','No noun follows, so the possessive pronoun "theirs" is needed.','后面没有名词，需要名词性物主代词 theirs。'],['gr','gr','gr']);
+G('fss3',3,`Scientists who study octopuses have found that ${BL} can solve puzzles and open jars.`,['these animals','it','this','one'],['퍼즐을 푸는 건 octopuses(복수)예요. 단수 대명사는 맞지 않아요.','It is the octopuses (plural) that solve puzzles; singular pronouns do not match.','解谜的是 octopuses（复数）；单数代词不匹配。'],['gr','gr','gr']);
+// fss4
+G('fss4',1,`The job requires writing reports, attending meetings, and ${BL} new employees.`,['training','to train','train','trained'],['나열은 같은 형태로 맞춰요: writing, attending, training.','Items in a list take the same form: writing, attending, training.','并列项形式要一致：writing, attending, training。'],['gm','gm','gm']);
+G('fss4',1,`Of the two routes, the coastal road is the ${BL}`,['longer.','longest.','more longer.','most long.'],['둘을 비교할 때는 비교급(longer)을 써요. 최상급은 셋 이상이에요.','Compare two things with the comparative (longer); the superlative is for three or more.','两者比较用比较级 longer；最高级用于三者以上。'],['gm','gm','gm']);
+G('fss4',2,`The new policy is intended to reduce waste, lower costs, and ${BL} recycling.`,['encourage','encouraging','encourages','to encouraging'],['to 뒤에 동사 원형이 나란히 와요: reduce, lower, encourage.','Base verbs line up after "to": reduce, lower, encourage.','to 后面并列动词原形：reduce, lower, encourage。'],['gm','gm','gm']);
+G('fss4',2,`The population of Tokyo is larger than ${BL}`,['that of any other city in Japan.','any other city in Japan.','other cities in Japan.','those of any other city in Japan.'],['인구는 인구와 비교해요. that = the population.','Compare a population with a population: "that" = the population.','人口要和人口比较：that = the population。'],[['gm','인구를 도시와 비교하게 돼요.','This compares a population with a city.','这是把人口和城市作比较。'],'gm',['gm','population은 단수라 those가 아니라 that이에요.','"Population" is singular, so "that," not "those."','population 是单数，应用 that 而不是 those。']]);
+G('fss4',2,`Walking through the forest at dawn, ${BL}`,['the hikers heard an owl calling.','an owl was heard calling by the hikers.','the call of an owl was heard.','there was an owl calling.'],['숲을 걷던 건 the hikers예요. 쉼표 바로 뒤에 와야 해요.','The hikers were the ones walking, so "the hikers" must come right after the comma.','在森林里走的是 the hikers，逗号后必须紧跟它。'],['gm','gm','gm']);
+G('fss4',3,`Written in just three weeks, ${BL}`,['the novel became an unexpected bestseller.','the author saw the novel become an unexpected bestseller.','readers made the novel an unexpected bestseller.','an unexpected bestseller was what the novel became.'],['3주 만에 "쓰인" 것은 the novel이에요.','What was "written in just three weeks" is the novel.','“三周内写成”的是 the novel。'],['gm','gm','gm']);
+G('fss4',3,`Like those of most deserts, ${BL} drop sharply at night.`,['the Sahara\'s temperatures','the Sahara','the Sahara has temperatures that','in the Sahara temperatures'],['those = temperatures예요. 기온은 기온과 비교해요.','"Those" = temperatures, so compare temperatures with temperatures.','those 指 temperatures，气温要和气温比较。'],['gm','gm','gm']);
+// fss5
+G('fss5',1,`${BL} going to rain this afternoon, so bring an umbrella.`,['It\'s','Its','Its\'','It'],['It is의 줄임말이 필요해요 → It\'s.','You need the contraction of "it is" → "It\'s."','需要 it is 的缩写 → It\'s。'],['gq','gq','gq']);
+G('fss5',2,`The children left ${BL} backpacks by the door.`,['their','there','they\'re','theirs'],['소유격이 필요해요 → their. there는 장소, they\'re는 they are예요.','A possessive is needed → "their." "There" is a place; "they\'re" means "they are."','需要所有格 → their。there 表地点，they\'re 是 they are。'],['gq','gq','gq']);
+G('fss5',2,`${BL} the scientist whose experiment changed the field?`,['Who\'s','Whose','Whos','Who'],['"Who is"의 줄임말이 필요해요 → Who\'s. Whose는 소유격이에요.','You need "who is" → "Who\'s." "Whose" is the possessive.','需要 who is → Who\'s。Whose 是所有格。'],['gq','gq','gq']);
+G('fss5',3,`The three ${BL} reports all recommended the same repair.`,['engineers\'','engineer\'s','engineers','engineers\'s'],['엔지니어 세 명(복수)의 소유 → s 뒤에 아포스트로피.','Three engineers (plural) own the reports → apostrophe after the s.','三位工程师（复数）的所有格 → 撇号放在 s 后面。'],['gq','gq','gq']);
 
 function whyOpt(q,i){
   if(i===q.a)return null;
@@ -3391,6 +3503,189 @@ if(LANG!=='ko'){for(const arr of [typeof VOCAB!=='undefined'?VOCAB:[],typeof VX!
 document.documentElement.lang=LANG==='zh'?'zh-CN':LANG;
 {const hb=$('#helpb');if(hb){const s=document.createElement('select');s.id='langsel';s.setAttribute('aria-label','Language');s.innerHTML=LANGS.map(([c,l])=>`<option value="${c}"${c===LANG?' selected':''}>${l}</option>`).join('');s.addEventListener('change',()=>{S.lang=s.value;save();location.reload()});hb.parentNode.insertBefore(s,hb)}}
 if(LANG!=='ko')i18Node(document.body);
+
+/* ================= v2 shell: Home · Course · Practice tests · Vocabulary + topic pages + Ask AI ================= */
+const tx=s=>LANG==='ko'?s:T(s);
+const strip2=h=>String(h==null?'':h).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+let TP=null,TQ=null;S.tq=S.tq||{};
+const IC2={home:GROUPS.find(g=>g.id==='home').ic,course:GROUPS.find(g=>g.id==='learn').ic,tests:GROUPS.find(g=>g.id==='exam').ic,vocab:GROUPS.find(g=>g.id==='vocab').ic};
+GROUPS.splice(0,GROUPS.length,
+ {id:'home',label:L3('홈','Home','首页'),ic:IC2.home,views:[['home','',''],['stats','','',1],['plan','','',1],['about','','',1],['pricing','','',1],['info','','',1]]},
+ {id:'course',label:L3('강의','Course','课程'),ic:IC2.course,views:[['train','',''],['review','','',1]]},
+ {id:'tests',label:L3('모의고사','Practice tests','模拟考试'),ic:IC2.tests,views:[['mock','',''],['test','','',1],['report','','',1]]},
+ {id:'vocab',label:L3('단어','Vocabulary','单词'),ic:IC2.vocab,views:[['vocab','','']]});
+A.navg=v=>{if(v==='about')return A.nav('about');const x=GROUPS.find(y=>y.id===v)||GROUPS[0];if(x.id==='course'){TP=null;TQ=null;skillOpen=null;DR=null}A.nav(x.views[0][0])};
+/* ----- topics ----- */
+const UNITS2=()=>COURSE.map((u,i)=>({u,i,ls:u.k.flatMap(k=>(VIDS[k]||[]).map(v=>({v,k})))}));
+const lesName=v=>{const t=vtx(v.t),j=t.indexOf(' · ');return j>0?t.slice(j+3):t};
+function findTopic(id){for(const U of UNITS2()){const j=U.ls.findIndex(x=>x.v.id===id);if(j>=0)return{U,j,v:U.ls[j].v,k:U.ls[j].k,num:U.i+'.'+(j+1)}}return null}
+const _tpc={};
+function topicGuess(q){const cs=q.c.map(x=>strip2(x)),ans=cs[q.a],pas=strip2(q.p),low=cs.map(x=>x.toLowerCase());
+  if(q.s==='BND'){if(/,\s+(who|which|whose|where)\b/.test(ans))return'bnd3';if(/\?/.test(ans))return'bnd1';if(/\.\s+[A-Z]/.test(ans)||/\b(however|therefore|moreover|nevertheless|consequently|instead|thus)\b/i.test(cs.join(' '))||/,\s+(and|but|so|yet|or|for)\b/.test(ans))return'bnd1';
+    if(/[;:]/.test(ans))return'bnd2';if(/—/.test(ans))return /—/.test(pas)?'bnd3':'bnd2';if(/,/.test(ans))return cs.some(x=>/[;:.]/.test(x))&&!/,\s*$/.test(ans)?'bnd1':'bnd3';
+    if(!/[,;:—.]/.test(ans))return'bnd4';return null}
+  if(q.s==='FSS'){if(cs.reduce((a,x)=>a+x.split(' ').length,0)/cs.length>=4)return'fss4';if(cs.some(x=>/['’]/.test(x))||low.filter(x=>/^(its|their|there|whose|your)$/.test(x)).length>=2&&low.some(x=>/['’]/.test(x)))return'fss5';const PR=/^(it|they|them|its|their|this|these|those|that|one|he|she|who|whom|whose|which|itself|themselves)$/;if(low.filter(x=>PR.test(x)).length>=2)return'fss3';
+    const has=w=>low.some(x=>x===w||x.startsWith(w+' '));if((has('is')&&has('are'))||(has('has')&&has('have'))||(has('was')&&has('were'))||(has('does')&&has('do'))||low.some(x=>!/ /.test(x)&&low.includes(x+'s')&&!low.some(y=>/ing$|^to |ed$|^will |^had /.test(y))))return'fss1';
+    return'fss2'}return null}
+function topicOf(q){if(q.tp)return q.tp;if(_tpc[q.id])return _tpc[q.id];const vs=VIDS[q.s]||[];let id=vs[0]?vs[0].id:null;const g=vs.length>1?topicGuess(q):null;if(g&&vs.some(v=>v.id===g))return _tpc[q.id]=g;if(vs.length>1){const c={};q.c.forEach((x,i)=>{if(i!==q.a){const l=lesFor(q,trapOf(q,i));c[l]=(c[l]||0)+1}});id=Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||id}return _tpc[q.id]=id}
+const _qz={};
+function quizIds(id){if(_qz[id])return _qz[id];const t=findTopic(id);if(!t||t.k==='GEN')return _qz[id]=[];const all=PQ.filter(q=>q.s===t.k&&topicOf(q)===id).sort((a,b)=>a.d-b.d||(a.id<b.id?-1:1));
+  const pick=[],take=(d,n)=>all.filter(q=>q.d===d&&!pick.includes(q)).slice(0,n).forEach(q=>pick.push(q));take(1,2);take(2,2);take(3,1);all.forEach(q=>{if(pick.length<5&&!pick.includes(q))pick.push(q)});
+  return _qz[id]=pick.sort((a,b)=>a.d-b.d).map(q=>q.id)}
+function pracSet(id){const t=findTopic(id);if(!t||t.k==='GEN')return[];const qz=quizIds(id);return pool(t.k).filter(q=>topicOf(q)===id&&!qz.includes(q.id))}
+function tpState(id){const t=findTopic(id),w=!!(S.vid&&S.vid[id]);if(!t||t.k==='GEN')return{w,only:1,done:w};const r=S.tq[id],qn=quizIds(id).length,ps=pracSet(id),pc=ps.filter(q=>S.drill[q.id]&&S.drill[q.id].ok).length,need=Math.min(8,ps.length);
+  const q=!!(r&&r.pass),p=need>0&&pc>=need;return{w,q,p,qn,best:r?r.best:null,pc,need,pn:ps.length,done:w&&q&&p}}
+function nextStep(){for(const U of UNITS2()){for(const x of U.ls){const s=tpState(x.v.id);if(!s.done){const st=!s.w?'watch':!s.q&&!s.only?'quiz':'practice';return{t:'topic',id:x.v.id,st,U}}}
+    if(U.u.id!=='u0'){const r=S.unit[U.u.id];if(!(r&&r.pass))return{t:'ut',U}}}return null}
+const STEPN=()=>({watch:L3('강의','Watch','看课'),quiz:L3('퀴즈','Quiz','小测'),practice:L3('실전 문제','Practice','实战练习')});
+/* ----- Home ----- */
+function home(){
+  backfill();const cur=S.diag.cur,pend=S.diag.m1done&&!S.diag.m2done,US=UNITS2(),allL=US.flatMap(U=>U.ls),wn=allL.filter(x=>S.vid&&S.vid[x.v.id]).length,nx=nextStep(),SN=STEPN();
+  let cta;if(cur||pend)cta={a:'nav',v:setView(S.diag.set),l:L3(`${SETS[S.diag.set][2]} 이어서 풀기`,`Continue ${T(SETS[S.diag.set][2])}`,`继续 ${T(SETS[S.diag.set][2])}`)};
+  else if(!nx)cta={a:'navg',v:'tests',l:L3('모의고사로 실전 연습','Take a practice test','做一套模拟考试')};
+  else if(nx.t==='ut')cta={a:'openUnit',v:nx.U.i,l:L3(`${nx.U.i}단원 테스트 보기`,`Take the Unit ${nx.U.i} test`,`参加第${nx.U.i}单元测试`)};
+  else{const t=findTopic(nx.id);cta={a:'openTopic',v:nx.id+'|'+nx.st,l:`${wn||S.log.length?L3('이어서','Continue','继续'):L3('시작','Start','开始')}: ${t.num} ${lesName(t.v)} · ${SN[nx.st]}`}}
+  const a=acc(),mk=MOCK.filter(s=>lastOf(s)).length,dg=lastOf('A'),wr=wrongIds().length,vd=(()=>{try{return dueList().length}catch(e){return 0}})(),stk=streak();
+  const weak=S.log.length?ranked().m.filter(x=>x.p<80).slice(0,3):[];
+  const how=[['1',SN.watch,L3('규칙 하나를 예문으로 풀어 주는 3~7분 영상. 영어·한국어·중국어 음성.','A 3–7 minute video that teaches one rule through examples. English, Korean or Chinese voice.','用例句讲清一条规则的3~7分钟视频，可选英语、韩语、中文配音。')],
+    ['2',SN.quiz,L3('강의 직후 개념 확인 5문제. 문제마다 해설이 나와요.','5 concept-check questions right after the lesson. Every answer is explained.','课后5道概念确认题，每题都有解析。')],
+    ['3',SN.practice,L3('시험과 같은 형식의 문제. 틀리면 힌트를 보고 다시 풀어요.','Test-style questions. Miss one and you get a hint and a second try.','与考试同形式的题目。答错会给提示，再试一次。')],
+    ['4',L3('단원 테스트','Unit test','单元测试'),L3(`단원이 끝나면 ${UQ}문항을 ${UMIN}분 안에. ${UPASS}점 이상이면 통과.`,`After each unit: ${UQ} questions in ${UMIN} minutes. Pass at ${UPASS}.`,`每单元结束后：${UMIN}分钟${UQ}题，${UPASS}分通过。`)],
+    ['5',L3('모의고사','Practice tests','模拟考试'),L3('실제 시험처럼 54문항 64분, 적응형 모듈 2개.','Like the real test: 54 questions in 64 minutes, two adaptive modules.','与真实考试一样：64分钟54题，两个自适应模块。')],
+    ['＋',L3('단어 · AI 질문','Words · Ask AI','单词 · 问AI'),L3('매일 단어를 외우고, 막히면 언제든 AI에게 물어보세요.','Learn words every day, and ask the AI whenever you are stuck.','每天背单词，遇到不懂的随时问AI。')]];
+  app.innerHTML=`
+  <section class="hero2"><div class="h2-k">DIGITAL SAT® · READING &amp; WRITING</div>
+    <h1>${L3('한 단계씩 확실히 배우고, 시험 날처럼 확인하세요.','Learn it step by step, then test yourself like test day.','一步一步学扎实，再像考试当天那样检验自己。')}</h1>
+    <p>${L3(`영상 강의 ${allL.length}편, 강의마다 개념 확인 퀴즈와 실전 문제, 단원 테스트, 실전 모의고사 ${MOCK.length}회, 그리고 필수 단어장.`,`${allL.length} short video lessons, a concept quiz and test-style practice after every lesson, unit tests, ${MOCK.length} full practice tests, and a core vocabulary deck.`,`${allL.length}节视频课，每节课后有概念小测和实战练习，还有单元测试、${MOCK.length}套完整模拟考试和核心词汇。`)}</p>
+    <div class="h2-row"><button class="btn cta" data-a="${cta.a}" data-v="${cta.v}">${cta.l} →</button>
+      <div class="h2-prog"><span>${L3('내 진도','YOUR PROGRESS','我的进度')}</span><b>${wn} / ${allL.length}</b><span>${L3('강의 시청','lessons watched','已看课程')}</span><i><em style="width:${pct(wn,allL.length)}%"></em></i></div>
+      ${stk?`<div class="h2-prog"><span>${L3('연속 학습','STREAK','连续学习')}</span><b>🔥 ${stk}</b><span>${L3('일째','days','天')}</span></div>`:''}</div></section>
+  ${srCard()}
+  <h2 class="sec">${L3('이렇게 공부해요','How it works','学习方式')}</h2>
+  <div class="how2">${how.map(h=>`<div class="hw"><b>${h[0]} · ${h[1]}</b><span>${h[2]}</span></div>`).join('')}</div>
+  <h2 class="sec">${L3('단원','Units','单元')}</h2>
+  <div class="ugrid">${US.map(U=>{const d=U.ls.filter(x=>tpState(x.v.id).done).length,r=S.unit[U.u.id],on=nx&&nx.U&&nx.U.i===U.i;return`<button class="ucard ${on?'on':''}" data-a="openUnit" data-v="${U.i}"><span class="uc-k">${L3(`${U.i}단원`,`UNIT ${U.i}`,`第${U.i}单元`)}${r&&r.pass?` · ✓ ${L3('테스트 통과','test passed','测试通过')}`:''}</span><b>${tx(U.u.t)}</b><span class="sub">${L3(`토픽 ${d} / ${U.ls.length} 완료`,`${d} of ${U.ls.length} topics done`,`已完成 ${d} / ${U.ls.length} 个主题`)}</span><i class="u-p"><i style="width:${pct(d,U.ls.length)}%"></i></i></button>`}).join('')}</div>
+  <div class="tri">
+    <button class="tcard" data-a="navg" data-v="tests"><span class="uc-k">${L3('모의고사','PRACTICE TESTS','模拟考试')}</span><b>${mk} / ${MOCK.length}</b><span class="sub">${dg?L3(`실력 진단 ${dg.c} / ${dg.n}`,`Diagnostic ${dg.c} / ${dg.n}`,`诊断 ${dg.c} / ${dg.n}`):L3('먼저 27문항 실력 진단부터','Start with the 27-question diagnostic','先做27题实力诊断')}</span></button>
+    <button class="tcard" data-a="navg" data-v="vocab"><span class="uc-k">${L3('단어','VOCABULARY','单词')}</span><b>${kCount('K').toLocaleString()}</b><span class="sub">${L3('확실히 아는 단어','words mastered','已掌握单词')}${vd?` · ${L3(`오늘 ${vd}장`,`${vd} cards today`,`今天${vd}张`)}`:''}</span></button>
+    <button class="tcard" data-a="nav" data-v="stats"><span class="uc-k">${L3('내 실력','MY LEVEL','我的水平')}</span><b>${a.n?a.p+'%':'–'}</b><span class="sub">${a.n?L3(`${a.n}문항 정답률`,`accuracy over ${a.n} questions`,`${a.n}题正确率`):L3('문제를 풀면 채워져요','Fills in as you answer','做题后显示')}${weak.length?` · ${L3('약한 유형','weakest','薄弱')}: ${skN(weak[0].k)}`:''}</span></button>
+    <button class="tcard" data-a="nav" data-v="review"><span class="uc-k">${L3('오답 노트','MISSED QUESTIONS','错题本')}</span><b>${wr}</b><span class="sub">${wr?L3('해설을 보고 다시 풀어요','Review and redo them','看解析后重做'):L3('틀린 문제가 여기 모여요','Missed questions collect here','答错的题会收集在这里')}</span></button>
+  </div>
+  <details class="fold"><summary>${L3('이번 주 목표 정하기 (선택)','Set goals for this week (optional)','设定本周目标（可选）')}</summary>${weekCard()}</details>
+  <p class="foot2"><a data-a="nav" data-v="about">${L3('서비스 소개','About RW Lab','服务介绍')}</a> · <a data-a="nav" data-v="pricing">${L3('요금제','Pricing','价格')}</a> · <a data-a="nav" data-v="info">${L3('이용 안내','Help','使用说明')}</a> · <a data-a="nav" data-v="plan">${L3('학습 계획 설정','Study plan settings','学习计划设置')}</a><br>${L3('SAT®는 College Board의 등록상표이며, College Board는 이 사이트와 제휴하거나 이 사이트를 보증하지 않습니다. 모든 강의·문항·해설은 RW Lab 자체 제작물입니다. 진도와 답안은 이 브라우저에만 저장돼요.','SAT® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site. All lessons, questions and explanations are RW Lab’s own work. Progress and answers are saved only in this browser.','SAT® 是 College Board 的注册商标，College Board 与本网站无关，也不为本网站背书。所有课程、题目和解析均为 RW Lab 原创。进度和答案只保存在此浏览器中。')}</p>`;
+}
+/* ----- Course ----- */
+function courseView(){
+  backfill();const US=UNITS2(),nx=nextStep(),SN=STEPN();
+  const chip=(id,st,done,on,lab)=>`<button class="stp ${done?'done':''} ${on?'on':''}" data-a="openTopic" data-v="${id}|${st}">${done?'✓ ':''}${lab||SN[st]}</button>`;
+  app.innerHTML=`<h1>${L3('강의','Course','课程')}</h1>
+  <p class="lead2">${L3(`${US.length}개 단원, ${US.reduce((a,U)=>a+U.ls.length,0)}개 토픽. 토픽마다 3단계예요: <b>강의</b>를 보고, <b>퀴즈</b>로 개념을 확인하고, <b>실전 문제</b>를 풀어요. 단원이 끝나면 <b>단원 테스트</b>를 봐요. 순서대로 하면 끝낸 단계에 ✓ 표시가 붙어요.`,`${US.length} units, ${US.reduce((a,U)=>a+U.ls.length,0)} topics. Every topic has three steps: <b>Watch</b> the lesson, take the <b>Quiz</b> to check the concept, then do test-style <b>Practice</b>. Finish a unit with its <b>Unit test</b>. Go in order — ticks show what you have finished.`,`${US.length}个单元，${US.reduce((a,U)=>a+U.ls.length,0)}个主题。每个主题分三步：<b>看课</b>、用<b>小测</b>确认概念、做<b>实战练习</b>。单元结束后参加<b>单元测试</b>。按顺序学习，完成的步骤会打 ✓。`)}</p>
+  ${US.map(U=>{const wd=U.ls.filter(x=>S.vid&&S.vid[x.v.id]).length,r=S.unit[U.u.id],allDone=U.ls.every(x=>tpState(x.v.id).done);
+    return`<section class="card unit2" id="u2_${U.i}"><div class="u2-h"><div><div class="uc-k">${L3(`${U.i}단원`,`UNIT ${U.i}`,`第${U.i}单元`)}</div><h2>${tx(U.u.t)}</h2><div class="sub">${tx(U.u.d)}</div></div><div class="u2-p"><span class="sub">${L3(`강의 ${wd} / ${U.ls.length} 시청`,`${wd} of ${U.ls.length} lessons watched`,`已看 ${wd} / ${U.ls.length} 节课`)}</span><i class="u-p"><i style="width:${pct(wd,U.ls.length)}%"></i></i></div></div>
+    ${U.ls.map((x,j)=>{const s=tpState(x.v.id),cur=nx&&nx.t==='topic'&&nx.id===x.v.id;return`<div class="trow2 ${cur?'cur':''} ${s.done?'done':''}"><button class="tr-m" data-a="openTopic" data-v="${x.v.id}|"><span class="tr-n">${U.i}.${j+1}</span><b>${lesName(x.v)}</b></button><span class="tr-min">${x.v.min} ${L3('분','min','分钟')}</span>
+      <span class="tr-s">${chip(x.v.id,'watch',s.w,cur&&nx.st==='watch')}${s.only?'':chip(x.v.id,'quiz',s.q,cur&&nx.st==='quiz')+chip(x.v.id,'practice',s.p,cur&&nx.st==='practice')}</span></div>`}).join('')}
+    ${U.u.id==='u0'?'':`<div class="u2-f ${nx&&nx.t==='ut'&&nx.U.i===U.i?'cur':''}"><span>${r&&r.pass?'✓ ':''}<b>${L3('단원 테스트','Unit test','单元测试')}</b> <span class="sub">${L3(`${UQ}문항 · ${UMIN}분 · ${UPASS}점 이상 통과`,`${UQ} questions · ${UMIN} min · pass at ${UPASS}`,`${UQ}题 · ${UMIN}分钟 · ${UPASS}分通过`)}${r&&r.best!=null?` · ${L3(`최고 ${r.best}점`,`best ${r.best}`,`最高${r.best}分`)}`:''}${allDone||r?'':` · ${L3('토픽을 끝낸 뒤 보는 것을 권해요','best after finishing the topics','建议学完主题后再考')}`}</span></span><button class="btn sm ${nx&&nx.t==='ut'&&nx.U.i===U.i?'pri':''}" data-a="startUT" data-v="${U.u.id}">${r?L3('다시 응시','Retake','重考'):L3('테스트 보기','Take the test','开始测试')}</button></div>`}</section>`}).join('')}
+  <section class="card unit2"><div class="u2-f" style="border:0;margin:0;padding:0"><span><b>${L3('전 범위 마무리','Put it all together','综合收尾')}</b> <span class="sub">${L3('유형을 섞어 풀고, 실전 모의고사로 확인해요.','Mix the question types, then check yourself with full practice tests.','混合题型练习，再用完整模拟考试检验。')}</span></span><span class="row"><button class="btn sm" data-a="startMixed">${L3('혼합 훈련 10문제','Mixed practice · 10','混合训练10题')}</button><button class="btn sm" data-a="navg" data-v="tests">${L3('모의고사','Practice tests','模拟考试')}</button></span></div></section>`;
+  if(S.openU2!=null){const el=document.getElementById('u2_'+S.openU2);S.openU2=null;if(el)setTimeout(()=>el.scrollIntoView({block:'start'}),30)}
+}
+/* ----- Topic page ----- */
+function tpPills(id){const s=tpState(id),SN=STEPN(),p=(n,st,d)=>`<a class="pl ${d?'done':''}" data-a="tpGo" data-v="${st}"><i>${d?'✓':n}</i>${SN[st]}</a>`;return p(1,'watch',s.w)+(s.only?'':p(2,'quiz',s.q)+p(3,'practice',s.p))}
+function tpSide(t){return`<div class="uc-k">${L3(`${t.U.i}단원`,`UNIT ${t.U.i}`,`第${t.U.i}单元`)}</div><b>${tx(t.U.u.t)}</b>${t.U.ls.map((x,j)=>{const d=tpState(x.v.id).done;return`<button class="sd ${x.v.id===t.v.id?'on':''}" data-a="openTopic" data-v="${x.v.id}|"><i class="${d?'done':''}">${d?'✓':''}</i><span><b>${t.U.i}.${j+1}</b> ${lesName(x.v)}</span></button>`}).join('')}<button class="sd back" data-a="navg" data-v="course">← ${L3('전체 단원','All units','全部单元')}</button>`}
+function tpPrac(id){const s=tpState(id),t=findTopic(id),wr=wrongIds().filter(q=>QI[q]&&QI[q].s===t.k).length;return`<p class="sub">${L3(`실제 시험과 같은 형식이에요. 틀리면 힌트를 보고 한 번 더 풀 수 있어요. 이 토픽 문제 ${s.need}개를 맞히면 완료예요.`,`Same format as the real test. If you miss one, you get a hint and one more try. Get ${s.need} of this topic’s questions right to finish.`,`与真实考试同形式。答错可看提示再试一次。答对本主题${s.need}题即完成。`)}</p>
+  <div class="row"><button class="btn ${s.w&&s.q&&!s.p?'pri':''}" data-a="tpDrill" data-v="${id}">${L3('실전 문제 풀기','Start practice','开始练习')} →</button><span class="chip ${s.p?'ok':'gray'}">${L3(`${s.pc} / ${s.need} 정답`,`${s.pc} / ${s.need} correct`,`${s.pc} / ${s.need} 正确`)}</span>${wr?`<button class="btn sm ghost2" data-a="nav" data-v="review">${L3(`이 유형 오답 ${wr}개 다시 보기`,`Review ${wr} missed in this skill`,`查看本题型错题 ${wr} 道`)}</button>`:''}</div>`}
+function topicView(){const t=findTopic(TP);if(!t){TP=null;return courseView()}const id=TP,s=tpState(id),US=UNITS2(),flat=US.flatMap(U=>U.ls.map((x,j)=>({id:x.v.id,n:U.i+'.'+(j+1),v:x.v}))),ix=flat.findIndex(x=>x.id===id),pv=flat[ix-1],nx=flat[ix+1],last=t.j===t.U.ls.length-1,qn=quizIds(id).length;
+  if(!TQ||TQ.id!==id)TQ={id,on:false};
+  app.innerHTML=`<div class="tp"><aside class="tp-side" id="tpside">${tpSide(t)}</aside><div class="tp-main">
+    <div class="sub"><a data-a="navg" data-v="course">${L3('강의','Course','课程')}</a> › ${L3(`${t.U.i}단원`,`Unit ${t.U.i}`,`第${t.U.i}单元`)} · ${tx(t.U.u.t)}</div>
+    <h1>${t.num} ${lesName(t.v)}</h1>
+    <p class="sub">${vtx(t.v.d)}</p>
+    <p class="sub">${L3(`강의 약 ${t.v.min}분`,`${t.v.min}-minute lesson`,`课程约${t.v.min}分钟`)}${s.only?'':` · ${L3(`퀴즈 ${qn}문항`,`${qn}-question quiz`,`小测${qn}题`)} · ${L3(`실전 문제 ${s.pn}개`,`${s.pn} practice questions`,`实战练习${s.pn}题`)}`}</p>
+    <div class="pills" id="tppills">${tpPills(id)}</div>
+    <section id="tp_watch"><h2><i>1</i>${L3('강의 보기','Watch the lesson','观看课程')}</h2>
+      <div class="vbox"><iframe src="lessons/${id}.html?lang=${LANG}" title="Lesson video" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+      <div class="row vrow" style="margin-top:8px"><span class="sub sp">${L3('Play를 누르세요. 화면 아래에서 음성 언어·자막·속도를 고를 수 있고, 끝까지 보면 완료로 표시돼요.','Press Play. Under the picture you can pick the voice, subtitles and speed. The lesson is marked complete when it reaches the end.','点击 Play。画面下方可选择配音语言、字幕和速度，看到最后会标记为完成。')}</span><button class="btn sm" data-a="vid" data-v="${id}">⛶ ${L3('크게 보기','Full screen','全屏')}</button><button class="btn sm" data-a="tpWatched" data-v="${id}">${L3('다 봤어요 — 완료로 표시','I watched it — mark complete','看完了 — 标记完成')}</button></div></section>
+    ${s.only?'':`<section id="tp_quiz"><h2><i>2</i>${L3('개념 확인 퀴즈','Check your understanding','概念确认小测')}</h2><div id="tq"></div></section>
+    <section id="tp_practice"><h2><i>3</i>${L3('실전 문제','Test-style practice','实战练习')}</h2><div id="tpprac">${tpPrac(id)}</div></section>`}
+    ${last&&t.U.u.id!=='u0'?`<section class="utcta"><div><b>${L3(`${t.U.i}단원의 마지막 토픽이에요`,`This is the last topic of Unit ${t.U.i}`,`这是第${t.U.i}单元的最后一个主题`)}</b><div class="sub">${L3(`단원 테스트 ${UQ}문항으로 단원 전체를 확인하세요.`,`Check the whole unit with the ${UQ}-question unit test.`,`用${UQ}题单元测试检验整个单元。`)}</div></div><button class="btn" data-a="startUT" data-v="${t.U.u.id}">${L3('단원 테스트 보기','Take the unit test','参加单元测试')} →</button></section>`:''}
+    <div class="pn">${pv?`<button data-a="openTopic" data-v="${pv.id}|"><span class="sub">${L3('이전 토픽','Previous topic','上一个主题')}</span><b>← ${pv.n} ${lesName(pv.v)}</b></button>`:'<span></span>'}${nx?`<button class="r" data-a="openTopic" data-v="${nx.id}|"><span class="sub">${L3('다음 토픽','Next topic','下一个主题')}</span><b>${nx.n} ${lesName(nx.v)} →</b></button>`:''}</div>
+  </div></div>`;
+  if(!s.only)tqDraw();
+  if(S.tpGo){const st=S.tpGo;S.tpGo=null;if(st!=='watch')setTimeout(()=>A.tpGo(st),40)}
+}
+function tpMeta(){if(!TP)return;const t=findTopic(TP);const a=$('#tppills'),b=$('#tpside'),c=$('#tpprac');if(a)a.innerHTML=tpPills(TP);if(b)b.innerHTML=tpSide(t);if(c)c.innerHTML=tpPrac(TP)}
+function tqDraw(){const el=$('#tq');if(!el||!TQ)return;const id=TQ.id,ids=quizIds(id),r=S.tq[id];
+  if(!TQ.on){el.innerHTML=`<p class="sub">${L3(`${ids.length}문항 · 한 문항씩 · 문제마다 해설이 나와요. ${ids.length}개 중 ${Math.ceil(ids.length*.8)}개 이상 맞히면 통과예요.`,`${ids.length} questions · one at a time · every answer is explained. Get ${Math.ceil(ids.length*.8)} of ${ids.length} to pass.`,`${ids.length}题 · 一次一题 · 每题都有解析。${ids.length}题答对${Math.ceil(ids.length*.8)}题即通过。`)}</p>
+    <div class="row"><button class="btn ${tpState(id).w&&!(r&&r.pass)?'pri':''}" data-a="tqStart">${r?L3('퀴즈 다시 풀기','Retake the quiz','重做小测'):L3('퀴즈 시작','Start the quiz','开始小测')} →</button>${r?`<span class="chip ${r.pass?'ok':'warn'}">${L3(`최고 ${r.best} / ${ids.length}`,`Best ${r.best} / ${ids.length}`,`最高 ${r.best} / ${ids.length}`)}${r.pass?' · ✓':''}</span>`:''}</div>`;return}
+  if(TQ.i>=ids.length){const c=ids.filter(x=>TQ.res[x]).length,pass=c>=Math.ceil(ids.length*.8);
+    el.innerHTML=`<div class="tqres ${pass?'ok':''}"><b>${c} / ${ids.length}</b><span>${pass?L3('통과했어요! 이제 실전 문제로 넘어가세요.','Passed! Move on to practice.','通过了！接着做实战练习吧。'):L3('아직이에요. 틀린 문제의 해설을 보고, 강의의 해당 부분을 다시 본 뒤 한 번 더 풀어 보세요.','Not yet. Read the explanations for what you missed, rewatch that part of the lesson, then try again.','还差一点。看看错题解析，重看课程相关部分，再试一次。')}</span></div>
+    <div class="row">${pass?`<button class="btn pri" data-a="tpDrill" data-v="${id}">${L3('실전 문제 풀기','Start practice','开始练习')} →</button>`:''}<button class="btn ${pass?'':'pri'}" data-a="tqStart">${L3('퀴즈 다시 풀기','Retake the quiz','重做小测')}</button></div>`;return}
+  const q=QI[ids[TQ.i]],pk=TQ.pick;
+  el.innerHTML=`<div class="row"><b>${TQ.i+1} / ${ids.length}</b><span class="chip gray">${DIFF[q.d]}</span></div>
+    <div class="qwrap tqq"><div class="card pass">${q.p}</div><div class="card"><div class="stem">${q.q}</div>
+    ${q.c.map((c,i)=>`<button class="ch ${pk==null?'':i===q.a?'right':i===pk?'wrong':''}" data-a="tqPick" data-v="${i}" ${pk==null?'':'disabled'}><b>${L[i]}</b><span>${c}</span></button>`).join('')}
+    ${pk==null?'':`${pk!==q.a&&whyOpt(q,pk)?(()=>{const[cd,rs]=whyOpt(q,pk);return`<div class="fb"><div class="row"><b>${L3(`내가 고른 ${L[pk]}가 틀린 이유`,`Why ${L[pk]} is wrong`,`${L[pk]} 错在哪里`)}</b>${TRAP[cd]?`<span class="chip bad">함정: ${TRAP[cd][0]}</span>`:''}</div><p>${rs}</p></div>`})():''}
+    <div class="exp"><b>${pk===q.a?L3('정답이에요.','Correct.','回答正确。'):L3(`정답은 ${L[q.a]}.`,`The answer is ${L[q.a]}.`,`正确答案是 ${L[q.a]}。`)}</b> ${q.e}</div>
+    <div class="row" style="margin-top:12px"><button class="btn sm ghost2" data-a="askOpen" data-v="explain">💬 ${L3('AI에게 더 물어보기','Ask AI about this','就这题问AI')}</button><span class="sp"></span><button class="btn pri" data-a="tqNext">${TQ.i<ids.length-1?L3('다음 문제','Next question','下一题'):L3('결과 보기','See result','查看结果')} →</button></div>`}</div></div>`}
+Object.assign(A,{
+  openTopic:v=>{const[id,st]=String(v).split('|');TP=id;TQ=null;DR=null;LC=null;skillOpen=null;if(UT){clearInterval(UT.timer);UT=null}S.tpGo=st||null;if(view!=='train')nav('train');else{render();window.scrollTo(0,0)}},
+  openUnit:v=>{TP=null;TQ=null;DR=null;skillOpen=null;S.openU2=+v;nav('train')},
+  tpGo:st=>{const el=document.getElementById('tp_'+st);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})},
+  tpWatched:id=>{S.vid=S.vid||{};if(!S.vid[id]){S.vid[id]=today();save();try{gainXP(30)}catch(e){}}tpMeta();tqDraw();A.tpGo('quiz')},
+  tqStart:()=>{TQ={id:TP,on:true,i:0,pick:null,res:{}};tqDraw();A.tpGo('quiz')},
+  tqPick:v=>{if(!TQ||TQ.pick!=null)return;const q=QI[quizIds(TQ.id)[TQ.i]];v=+v;TQ.pick=v;const ok=v===q.a;TQ.res[q.id]=ok;if(!ok){S.wp=S.wp||{};S.wp[q.id]=v;const cd=trapOf(q,v);S.trap[cd]=(S.trap[cd]||0)+1}logAns(q,ok,'d');const r=S.drill[q.id]||{n:0};S.drill[q.id]={n:r.n+1,ok};save();tqDraw()},
+  tqNext:()=>{TQ.i++;TQ.pick=null;const ids=quizIds(TQ.id);if(TQ.i>=ids.length){const c=ids.filter(x=>TQ.res[x]).length,o=S.tq[TQ.id]||{best:0},pass=c>=Math.ceil(ids.length*.8);S.tq[TQ.id]={best:Math.max(o.best||0,c),pass:o.pass||pass,date:today()};save();if(pass&&!o.pass){try{confetti()}catch(e){}}tpMeta()}tqDraw();A.tpGo('quiz')},
+  tpDrill:id=>{const t=findTopic(id),qz=quizIds(id),ps=pracSet(id),fresh=ps.filter(q=>!(S.drill[q.id]&&S.drill[q.id].ok)),rest=pool(t.k).filter(q=>!qz.includes(q.id)&&!ps.includes(q)&&!(S.drill[q.id]&&S.drill[q.id].ok));
+    let ids=fresh.slice(0,10).map(q=>q.id);if(ids.length<10)ids=ids.concat(shuffle(rest).slice(0,10-ids.length).map(q=>q.id));if(!ids.length)ids=shuffle(ps.length?ps:pool(t.k)).slice(0,10).map(q=>q.id);
+    DR={k:t.k,ids,i:0,pick:null,res:{}};render();window.scrollTo(0,0)}});
+{const _sut=A.startUT;A.startUT=v=>{if(view!=='train'){view='train';try{location.hash='train'}catch(e){}}_sut(v)}}
+train=function(){if(LC)return lecture();if(DR)return drill();if(UT)return utest();if(TP)return topicView();if(skillOpen)return skillPage(skillOpen);return courseView()};
+window.addEventListener('message',e=>{const m=e.data||{};if(!TP||view!=='train'||DR)return;if(m.type==='lessonDone'){tpMeta();tqDraw()}});
+/* 강의 속 'practice' 버튼: 토픽 화면에서는 퀴즈로 */
+{const _sd=A.startDrill;A.startDrill=k=>{if(TP&&!DR&&!$('#vidov')&&findTopic(TP)&&findTopic(TP).k===k&&A._fromLesson){A._fromLesson=0;return A.tpGo('quiz')}_sd(k)};
+ window.addEventListener('message',e=>{const m=e.data||{};if(m.type==='lessonPractice')A._fromLesson=1},true)}
+/* 모의고사 화면에 실력 진단 카드 */
+{const _r=render;render=function(){_r();try{
+  if(view==='mock'&&!TS&&lastOf('A')&&!$('#dgcard')){const h=app.querySelector('h1');if(h){const dg=lastOf('A'),d=document.createElement('div');d.id='dgcard';d.className='card';d.innerHTML=`<div class="row"><div class="sp"><b>${L3('실력 진단','Diagnostic test','实力诊断')}</b> <span class="chip ${dg?'ok':'gray'}">${dg?`${dg.c} / ${dg.n}`:L3('아직 안 봄','Not taken','未参加')}</span><div class="sub">${L3('27문항 · 32분. 처음 한 번 보면 약한 유형을 찾아 줘요.','27 questions · 32 minutes. Take it once at the start to find your weak question types.','27题 · 32分钟。开始时做一次，找出薄弱题型。')}</div></div>${dg?`<button class="btn sm" data-a="nav" data-v="report">${L3('리포트 보기','View report','查看报告')}</button>`:''}<button class="btn sm ${dg?'':'pri'}" data-a="nav" data-v="test">${dg?L3('진단 화면','Open diagnostic','打开诊断'):L3('진단 시작','Start diagnostic','开始诊断')}</button></div>`;const p=h.nextElementSibling;(p&&p.tagName==='P'?p:h).after(d)}}
+  const back={test:['tests',L3('모의고사','Practice tests','模拟考试')],report:['tests',L3('모의고사','Practice tests','模拟考试')],stats:['home',L3('홈','Home','首页')],review:['course',L3('강의','Course','课程')],plan:['home',L3('홈','Home','首页')],about:['home',L3('홈','Home','首页')],pricing:['home',L3('홈','Home','首页')],info:['home',L3('홈','Home','首页')]}[view];
+  if(back&&!TS&&!document.body.classList.contains('exam')&&!$('#bk2')){const b=document.createElement('button');b.id='bk2';b.className='bk2';b.setAttribute('data-a','navg');b.setAttribute('data-v',back[0]);b.textContent='← '+back[1];app.prepend(b)}
+  askSync()}catch(e){}}}
+/* ----- Ask AI ----- */
+const ASK={open:false,msgs:[],busy:false};
+function askQ(){let q=null,ans=false,mine=null;
+  if(view==='train'&&DR&&DR.ids&&DR.i<DR.ids.length){q=QI[DR.ids[DR.i]];ans=DR.pick!=null;mine=DR.pick!=null?DR.pick:DR.first}
+  else if(view==='train'&&TP&&TQ&&TQ.on&&TQ.i<quizIds(TQ.id).length){q=QI[quizIds(TQ.id)[TQ.i]];ans=TQ.pick!=null;mine=TQ.pick}
+  else if(view==='review'&&typeof RV!=='undefined'&&RV&&QI[RV]){q=QI[RV];ans=true;mine=(S.wp||{})[RV]}
+  return q?{q,ans,mine}:null}
+function askCtx(){const o=askQ();let c='Where the student is: '+({home:'home page',train:'course',mock:'practice tests page',test:'diagnostic page',vocab:'vocabulary',review:'missed-questions notes',stats:'progress page'}[view]||view);
+  if(view==='train'&&TP){const t=findTopic(TP);if(t)c+=`\nCurrent lesson: ${t.num} ${t.v.t.en} — ${t.v.d.en}`}
+  if(o){const q=o.q;c+=`\nQuestion type: ${SK[q.s][0]}\nPassage: ${strip2(q.p).slice(0,2200)}\nQuestion: ${strip2(q.q)}\nChoices: ${q.c.map((x,i)=>L[i]+') '+strip2(x)).join(' | ')}\nCorrect answer: ${L[q.a]}`;
+    if(o.mine!=null)c+=`\nStudent chose: ${L[o.mine]}`;
+    c+=o.ans?`\nStatus: the student has finished this question and has seen the answer. Site explanation: ${strip2(q.e).slice(0,900)}`:`\nStatus: the student has NOT finished this question yet. Do not state or confirm the correct answer; guide with hints and questions only.`}
+  return c.slice(0,6000)}
+function askMd(s){return esc(s).replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>').replace(/`([^`\n]+)`/g,'<code>$1</code>').replace(/\n/g,'<br>')}
+function askLeft(){const d=today();S.ask=S.ask&&S.ask.d===d?S.ask:{d,n:0};return 40-S.ask.n}
+function askDraw(){const p=$('#askp');if(!p)return;const o=askQ(),sug=o?[L3('이 문제 어떻게 접근해요?','How should I approach this question?','这道题该怎么入手？'),o.ans?L3('내 답이 왜 틀렸는지 쉽게 설명해 줘','Explain simply why my answer was wrong','简单解释我的答案为什么错'):L3('힌트 하나만 줘','Give me one hint','给我一个提示'),L3('비슷한 예문으로 하나 더 설명해 줘','Explain with one more similar example','再用一个类似的例子讲讲')]:
+    [L3('세미콜론과 콜론은 언제 써요?','When do I use a semicolon vs. a colon?','分号和冒号分别什么时候用？'),L3('지문을 빨리 읽는 방법을 알려 줘','How can I read passages faster?','怎样更快地读文章？'),L3('however와 therefore 차이를 예문으로','Show however vs. therefore with examples','用例句说明 however 和 therefore 的区别')];
+  p.innerHTML=`<div class="ak-h"><b>💬 ${L3('AI 튜터','AI tutor','AI 辅导')}</b><span class="sub">${o?L3('지금 보는 문제를 알고 있어요','It can see the question you are on','它知道你正在看的题'):L3('SAT 읽기·쓰기 무엇이든','Anything about SAT Reading & Writing','SAT 阅读与写作的任何问题')}</span><span class="sp"></span><button class="ak-x" data-a="askClose" aria-label="Close">✕</button></div>
+  <div class="ak-b" id="akb">${ASK.msgs.length?ASK.msgs.map(m=>`<div class="ak-m ${m.role==='user'?'u':'a'} ${m.err?'err':''}">${m.role==='user'?esc(m.content).replace(/\n/g,'<br>'):askMd(m.content)}</div>`).join(''):`<div class="ak-e"><p>${L3('막히는 곳을 편하게 물어보세요. 한국어로 물어보면 한국어로 설명해요.','Ask about anything you are stuck on. Ask in your own language and it answers in that language.','哪里不懂就问。用中文提问，它就用中文解释。')}</p>${sug.map(x=>`<button class="ak-s" data-a="askSend" data-v="${esc(x)}">${x}</button>`).join('')}</div>`}${ASK.busy?`<div class="ak-m a dots"><i></i><i></i><i></i></div>`:''}</div>
+  <form class="ak-f" id="akf"><textarea id="aki" rows="1" maxlength="1500" placeholder="${L3('질문을 입력하세요','Type your question','输入你的问题')}"></textarea><button class="btn pri" ${ASK.busy?'disabled':''}>${L3('보내기','Send','发送')}</button></form>
+  <div class="ak-n">${L3(`AI 답변은 틀릴 수 있어요. 오늘 남은 질문 ${askLeft()}개.`,`AI answers can be wrong. ${askLeft()} questions left today.`,`AI 的回答可能有误。今天还可提问 ${askLeft()} 次。`)}</div>`;
+  const b=$('#akb');if(b)b.scrollTop=b.scrollHeight}
+function askSync(){let f=$('#askfab');if(!f){f=document.createElement('button');f.id='askfab';f.setAttribute('data-a','askOpen');f.innerHTML=`💬 <span>${L3('AI에게 질문','Ask AI','问AI')}</span>`;document.body.appendChild(f);const p=document.createElement('div');p.id='askp';document.body.appendChild(p);
+    document.addEventListener('submit',e=>{if(e.target&&e.target.id==='akf'){e.preventDefault();const i=$('#aki');if(i&&i.value.trim())A.askSend(i.value)}});
+    document.addEventListener('keydown',e=>{if(e.target&&e.target.id==='aki'&&e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(e.target.value.trim())A.askSend(e.target.value)}})}
+  const hide=!!TS||!!UT||document.body.classList.contains('exam');f.style.display=hide||ASK.open?'none':'';if(hide&&ASK.open){ASK.open=false}$('#askp').className=ASK.open?'on':''}
+Object.assign(A,{
+  askOpen:v=>{ASK.open=true;askSync();askDraw();if(v==='explain'&&!ASK.busy)A.askSend(L3('이 문제를 더 쉽게 설명해 줘. 내가 헷갈릴 만한 부분도 짚어 줘.','Explain this question more simply, and point out what makes it confusing.','把这道题讲得更简单些，并指出容易混淆的地方。'));else{const i=$('#aki');if(i)i.focus()}},
+  askClose:()=>{ASK.open=false;askSync()},
+  askSend:async txt=>{txt=String(txt||'').trim().slice(0,1500);if(!txt||ASK.busy)return;if(askLeft()<=0){ASK.msgs.push({role:'assistant',err:1,content:L3('오늘 질문 한도(40개)를 다 썼어요. 내일 다시 물어보세요.','You have used today’s 40 questions. Please ask again tomorrow.','今天的40次提问已用完，明天再问吧。')});return askDraw()}
+    ASK.msgs.push({role:'user',content:txt});ASK.busy=true;askDraw();
+    try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lang:LANG,context:askCtx(),messages:ASK.msgs.filter(m=>!m.err).slice(-10).map(m=>({role:m.role,content:m.content}))})});
+      let j=null;try{j=await r.json()}catch(e){}
+      if(r.ok&&j&&j.text){ASK.msgs.push({role:'assistant',content:j.text});S.ask.n++;save()}
+      else ASK.msgs.push({role:'assistant',err:1,content:r.status===429?L3('질문이 너무 많아요. 잠시 뒤에 다시 시도해 주세요.','Too many questions right now. Please try again in a little while.','提问太频繁了，请稍后再试。'):r.status===404||r.status===405||r.status===503?L3('AI 튜터는 아직 연결 전이에요. 정식 사이트에서 곧 사용할 수 있어요.','The AI tutor is not connected yet. It will be available on the live site soon.','AI 辅导尚未接通，很快会在正式网站上线。'):L3('답변을 가져오지 못했어요. 잠시 뒤에 다시 시도해 주세요.','Could not get an answer. Please try again in a moment.','未能获取回答，请稍后再试。')})}
+    catch(e){ASK.msgs.push({role:'assistant',err:1,content:L3('AI 튜터에 연결하지 못했어요. 인터넷 연결을 확인하거나, 정식 사이트에서 이용해 주세요.','Could not reach the AI tutor. Check your connection, or use it on the live site.','无法连接 AI 辅导。请检查网络，或在正式网站上使用。')})}
+    ASK.busy=false;askDraw()}});
 
 {const h=location.hash.slice(1);if(VIEWS.some(v=>v[0]===h))view=h}
 render();

@@ -13,3 +13,10 @@ If a lesson has no recorded audio for a language, the player falls back to the d
 GitHub → Actions → **Generate lesson audio** → Run workflow (lessons `all`, langs `en,ko,zh`).
 Needs either repository variables `GCP_WIF_PROVIDER`, `GCP_SA_EMAIL`, `GCP_PROJECT_ID` (same as TeensMBA)
 or a secret `GOOGLE_TTS_API_KEY`.
+
+## AI tutor ("Ask AI")
+`api/ask.js` is a Vercel serverless function that answers student questions with the Claude API.
+Set these in Vercel → Project → Settings → Environment Variables, then redeploy:
+- `ANTHROPIC_API_KEY` (required) — without it the button shows "not connected yet".
+- `TUTOR_MODEL` (optional, default `claude-sonnet-5-5`) · `TUTOR_HOURLY_LIMIT` (optional, per IP, default 30).
+The browser also caps each student at 40 questions a day. Set a monthly spend limit in the Anthropic Console as the hard stop.
