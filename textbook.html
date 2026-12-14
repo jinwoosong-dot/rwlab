@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head>
+<link rel="stylesheet" href="fonts/pretendard/pretendard.css"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RW Lab · Lesson textbook</title>
 <style>
 
 :root{--ink:#17213b;--mut:#5b6580;--line:#e3e7f0;--pri:#2447b8;--pri2:#e8eefc;--ok:#18a058;--bad:#e0464e;--warn:#f2b632;--subj:#2f6fe4;--verb:#e0464e;--bg:#0f1730}
 *{box-sizing:border-box}html,body{margin:0;height:100%}
-body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+body{font-family:'Pretendard Variable',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
 .player{max-width:1100px;width:100%;margin:0 auto;padding:12px;display:flex;flex-direction:column;gap:10px;flex:1}
 .top{display:flex;align-items:center;gap:10px;color:#fff}.top h1{font-size:16px;margin:0;font-weight:700}.top .sp{flex:1}
 .top select,.top button{font:inherit;font-size:13px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;padding:6px 10px;cursor:pointer}
@@ -99,7 +100,7 @@ body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC
 @font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(../fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
 @font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(../fonts/PlusJakartaSans-ExtraBold.woff2) format('woff2')}
 html,body{height:auto;min-height:0}
-body{display:block;background:#0f1b3d;font-family:'Plus Jakarta Sans',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500}
+body{display:block;background:#0f1b3d;font-family:'Plus Jakarta Sans','Pretendard Variable',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500}
 .player{max-width:1040px;padding:18px;display:block;flex:none}
 body.embed .player{max-width:none;padding:0 0 12px}body.embed .stagewrap{border-radius:0}body.embed .sub{border-radius:0}body.embed .bar,body.embed .ctrl,body.embed .chap{margin-left:14px;margin-right:14px}
 .stagewrap{border-radius:18px 18px 0 0;box-shadow:none}
@@ -112,7 +113,7 @@ body.embed .player{max-width:none;padding:0 0 12px}body.embed .stagewrap{border-
 .ctrl .sp{flex:1}
 .ctrl button{font-size:14px;font-weight:700;background:#16255a;color:#dce4ff;border:1px solid #2a3f8a;border-radius:10px;padding:8px 12px;min-height:38px;min-width:0;transition:background .15s,transform .1s}
 .ctrl button:hover{background:#1d3073}.ctrl button:active{transform:scale(.97)}
-.ctrl button.main{background:#3f6bf0;border-color:#3f6bf0;color:#fff;font-weight:800;min-width:104px}
+.ctrl button.main{background:#2447b8;border-color:#2447b8;color:#fff;font-weight:800;min-width:104px}
 .ctrl button.main:hover{background:#3059d6}
 .ctrl label{display:flex;align-items:center;gap:6px;color:#9fb0e6}
 .ctrl select{font:inherit;font-size:13px;font-weight:700;background:#16255a;color:#dce4ff;border:1px solid #2a3f8a;border-radius:10px;padding:7px 10px;cursor:pointer}
@@ -120,7 +121,7 @@ body.embed .player{max-width:none;padding:0 0 12px}body.embed .stagewrap{border-
 .time{min-width:0;text-align:left;color:#9fb0e6;margin-left:4px}
 .chap{margin-top:10px}
 .chap button{font-weight:700;background:#16255a;color:#c9d4f5;border:1px solid #2a3f8a;padding:5px 10px}
-.chap button.on{background:#3f6bf0;border-color:#3f6bf0;color:#fff}
+.chap button.on{background:#2447b8;border-color:#2447b8;color:#fff}
 .note{margin:10px 0 0}
 body.embed .note{display:none}
 @media (max-width:560px){.ctrl label span{display:none}.ctrl button{padding:8px 10px}.ctrl button.main{min-width:84px}.chap button{font-size:12px}}
@@ -130,13 +131,13 @@ body.embed .note{display:none}
 @font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(fonts/PlusJakartaSans-Bold.woff2) format('woff2')}
 @font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(fonts/PlusJakartaSans-ExtraBold.woff2) format('woff2')}
 html,body{height:auto}
-body{display:block;background:#eef1f7;color:#17213b;font-family:'Plus Jakarta Sans',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500;line-height:1.65}
+body{display:block;background:#eef1f7;color:#17213b;font-family:'Plus Jakarta Sans','Pretendard Variable',"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Noto Sans SC","Malgun Gothic",system-ui,sans-serif;font-weight:500;line-height:1.65}
 .tb-bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e3e7f0;display:flex;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
 .tb-bar b{font-size:15px}.tb-bar .sp{flex:1}
 .tb-bar select,.tb-bar button{font:inherit;font-size:14px;font-weight:700;border:1px solid #d9dfec;background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:#17213b}
 .tb-bar button.pri{background:#2447b8;border-color:#2447b8;color:#fff}
 .tb-wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
-.tb-cover{background:linear-gradient(120deg,#16255a,#2447b8 70%,#3f6bf0);color:#fff;border-radius:18px;padding:26px 28px;margin-bottom:18px}
+.tb-cover{background:linear-gradient(120deg,#16255a,#2447b8 70%,#2447b8);color:#fff;border-radius:18px;padding:26px 28px;margin-bottom:18px}
 .tb-cover small{font-size:12px;font-weight:800;letter-spacing:.1em;color:#b9c8ff}.tb-cover h1{margin:6px 0 6px;font-size:28px;line-height:1.25}.tb-cover p{margin:0;color:#dfe6ff}
 .tb-toc{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}.tb-toc li{background:rgba(255,255,255,.14);border-radius:999px;padding:3px 12px;font-size:13px}
 .les{background:#fff;border:1px solid #e3e7f0;border-radius:18px;padding:22px 24px;margin-bottom:18px}

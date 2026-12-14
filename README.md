@@ -25,3 +25,7 @@ The browser also caps each student at 40 questions a day. Set a monthly spend li
 `textbook.html?ids=<lesson ids>&lang=en|ko|zh` shows a printable textbook built from each lesson's slides and narration
 (`lessons/<id>.notes.json`). After editing `lessons/src/*.js`, run `node scripts/build_notes.mjs` to rebuild it.
 Fonts in `fonts/` are Plus Jakarta Sans (SIL Open Font License, see `fonts/OFL.txt`).
+
+## Design system
+
+Colors, type, spacing, radius and component rules are in `DESIGN.md`; the values are CSS variables in `:root` in `index.html`. Fonts are self-hosted in `fonts/` (Pretendard Variable and Plus Jakarta Sans, both OFL).
