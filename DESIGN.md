@@ -1,7 +1,7 @@
 # RW Lab design system
 
 For: teenagers (about 14–18) studying for the digital SAT Reading and Writing on their own, often on a phone, in English, Korean or Chinese.
-Feeling: **calm and focused while studying, bright and rewarding when they make progress.** Test screens stay quiet; home, progress and rewards can be playful.
+Feeling: **calm and simple — a quiet desk, not a game.** White surfaces, one blue, thin borders, almost no decoration. Rewards (streak, level, completion) are small and never interrupt studying.
 
 All values live as CSS variables in `:root` in `index.html`. Pages use the names, never raw values.
 
@@ -28,8 +28,8 @@ All values live as CSS variables in `:root` in `index.html`. Pages use the names
 | `--bad` / `--badbg` | #b83232 / #fdeaea | Wrong, needs work |
 | `--warn` / `--warnbg` | #a26a00 / #fff4d9 | Caution, due for review |
 
-Unit colors (one per course unit, in `UMETA`) are a categorical set used only for the unit icon and its small progress ring, never for buttons or text.
-No gradients except the navy hero, which uses navy → primary.
+All course units use the same primary blue for their icon and progress ring (`UMETA`); units are told apart by number and icon, not color.
+No gradients anywhere in the app UI. The home hero is a plain white card; navy is only for the lesson player and the landing-page banner.
 
 ## Typography
 
@@ -40,7 +40,7 @@ No gradients except the navy hero, which uses navy → primary.
 | `--font-read` Georgia (system serif) | **Reading passages and answer choices only**, so practice looks like the test |
 
 Scale (8 sizes): `--fs-xs` 12 · `--fs-sm` 14 · `--fs-md` 16 (body) · `--fs-lg` 18 (passages) · `--fs-xl` 20 · `--fs-2xl` 24 · `--fs-3xl` 30 · `--fs-4xl` 40.
-Weights: 400 body, 600 labels/buttons, 700 h2–h3, 800 h1 and big numbers.
+Weights: 400 body, 600 labels/buttons, 700 headings and big numbers. Nothing heavier than 700.
 Line height 1.6 for body, 1.7 for passages, 1.2–1.3 for headings. Passages are held to about 68 characters per line (`--read`).
 
 ## Spacing and layout
@@ -53,7 +53,7 @@ Mobile: bottom tab bar (Home, Course, Practice tests, Vocabulary); touch targets
 
 Radius: `--r-sm` 6 (tags, small chips) · `--r-md` 10 (buttons, inputs, answer choices) · `--r-lg` 16 (cards) · `--r-xl` 24 (hero, big panels) · `--r-pill` (step chips, status pills).
 Shadows: `--sh-1` for resting cards, `--sh-2` for popovers and the tutor panel.
-Signature: `--sh-pop` — a flat offset shadow in `--pri-200`, used **only** on the one thing the student should look at now (the lesson player, the current unit). Never on more than one element per screen.
+Cards have no shadow, only a 1px border. The current item is marked with a `--pri` or `--pri-200` border, not with a shadow. Hover changes border or fill color; nothing moves or lifts. Motion is limited to short fades, and is off when the device asks for reduced motion.
 
 ## Components
 
@@ -68,5 +68,5 @@ Signature: `--sh-pop` — a flat offset shadow in `--pri-200`, used **only** on 
 ## Imagery and icons
 
 - One icon set: the inline SVG icons in `ICN` (24px grid, 1.8 stroke, round caps), colored with `currentColor`.
-- Emoji are kept only for celebration moments (lesson complete, streak). Functional icons (menus, buttons, labels) use `ICN`. Some older screens still use emoji as icons; replace them as those screens are touched.
+- No emoji as icons or labels. The only ones left are small reward marks: streak 🔥, completion 🎉, mastery levels 🌱🌿🌳🏆, badges 🏅🔒, and the Bluebook-style test markers 📍🔖. Vocabulary memory aids keep their emoji because the picture is the content.
 - Lesson slides are drawn with HTML/CSS, not photos. No stock photos, no illustrations of real people.
